@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T15:18:59+00:00",
+  "generatedAt": "2026-11-28T14:20:51+00:00",
   "timezone": "UTC",
   "scope": "Terceira, Azores",
   "sourcesChecked": [
@@ -12,7 +12,7 @@
     {
       "url": "https://eventosterceira.pt/pt/special/",
       "ok": true,
-      "structuredEvents": 128
+      "structuredEvents": 123
     },
     {
       "url": "https://eventosterceira.pt/pt/",
@@ -394,48 +394,6 @@
       "image": ""
     },
     {
-      "id": "american-party-traditional-american-open-jam-night",
-      "name": "American Party — Traditional American Open Jam Night",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-11-27",
-      "area": "Terceira Island",
-      "venue": "Lar Doce Livro, Rua de São João, Angra do Heroísmo",
-      "description": "Traditional American open jam night at 20:30 at Lar Doce Livro. Free admission (per programme). OCR note [?]: host names garbled in flyer read.",
-      "source": "https://www.instagram.com/livraria_lardocelivro/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Lar Doce Livro, Rua de São João, Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "blush-girls-night-out-dj-victor",
-      "name": "BLUSH — Girls Night Out (DJ Victor)",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-11-27",
-      "area": "Twins The Club, Angra do Heroísmo",
-      "venue": "Twins The Club",
-      "description": "Noite BLUSH — Girls Night Out com DJ Victor no Twins The Club, sexta-feira, 27 de novembro de 2026, das 00:30 às 06:00. Homens 10 €, mulheres 5 € (consumo mínimo obrigatório); guest list com 1 cocktail.",
-      "source": "https://www.instagram.com/twinstheclub/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Twins The Club",
-      "image": ""
-    },
-    {
-      "id": "best-of-curtas-curtas-vila-do-conde",
-      "name": "Best of Curtas — Curtas Vila do Conde",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-11-27",
-      "area": "Terceira Island",
-      "venue": "Casa do Sal",
-      "description": "An adult screening of contemporary short films from the Curtas Vila do Conde festival at Casa do Sal. Tickets cost €2 for members and €3 for the general public.",
-      "source": "https://www.instagram.com/p/DfeYo_Hj8Pm/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Casa do Sal",
-      "image": ""
-    },
-    {
       "id": "christmas-market-vila-do-porto-judeu",
       "name": "Christmas Market | Vila do Porto Judeu",
       "category": "Events",
@@ -478,48 +436,6 @@
       "image": ""
     },
     {
-      "id": "fado-atl-ntico-festival",
-      "name": "Fado Atlântico Festival",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-11-27",
-      "area": "Terceira Island",
-      "venue": "Igreja do Regimento de Guarnição N.º1",
-      "description": "The Church of the Garrison Regiment No. 1, in Monte Brasil, hosts, on Friday, 27 November 2026, at 21:30, another edition of the Fado Atlântico Festival. The concert stars Cláudia Picado, and also features the invited fado singers Fábio Ourique, Lisele Silva, Nélia Martins, Américo Roque, André Gonçalves, Tiago Azevedo, Vera Brasil, Guida Lima and Susana Lemos. The performers will be accompanied by musicians Evandro Meneses, Paulo Cunha and Pedro Morais,…",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Igreja do Regimento de Guarnição N.º1",
-      "image": ""
-    },
-    {
-      "id": "festa-americana-traditional-american-open-jam-night",
-      "name": "Festa Americana — Traditional American Open Jam Night",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-11-27",
-      "area": "Terceira Island",
-      "venue": "Lar Doce Livro, Rua de São João, Angra do Heroísmo",
-      "description": "Noite de roda aberta (open jam) de música tradicional americana às 20h30 na Lar Doce Livro. Entrada livre (segundo o programa). Nota OCR [?]: nomes dos anfitriões incertos na leitura do cartaz.",
-      "source": "https://www.instagram.com/livraria_lardocelivro/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Lar Doce Livro, Rua de São João, Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "festival-fado-atl-ntico",
-      "name": "Festival Fado Atlântico",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-11-27",
-      "area": "Terceira Island",
-      "venue": "Igreja do Regimento de Guarnição N.º1",
-      "description": "A Igreja do Regimento de Guarnição N.º 1, no Monte Brasil, acolhe, no dia 27 de novembro de 2026, sexta-feira, às 21h30, mais uma edição do Festival Fado Atlântico. O concerto tem como protagonista Cláudia Picado, contando ainda com a participação dos fadistas convidados Fábio Ourique, Lisele Silva, Nélia Martins, Américo Roque, André Gonçalves, Tiago Azevedo, Vera Brasil, Guida Lima e Susana Lemos. Os intérpretes serão acompanhados pelos músicos Evandro Meneses, Paulo Cunha e Pedro Morais,…",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Igreja do Regimento de Guarnição N.º1",
-      "image": ""
-    },
-    {
       "id": "festival-iii-azores-comedy-fest",
       "name": "Festival: III Azores Comedy Fest",
       "category": "Events",
@@ -531,20 +447,6 @@
       "source": "https://www.instagram.com/p/DYokj1ujXdM/",
       "sourceLabel": "Eventos Terceira",
       "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "live-music-low-key-acoustic",
-      "name": "Live music: Low Key (acoustic)",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-11-27",
-      "area": "The Garden Club, Angra do Heroísmo",
-      "venue": "The Garden Club",
-      "description": "Low Key perform an acoustic set at The Garden Club on Friday, 27 November 2026, from 20:00. The club hosts live music on Fridays.",
-      "source": "https://www.instagram.com/thegardenclub.angra/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "The Garden Club",
       "image": ""
     },
     {
@@ -587,20 +489,6 @@
       "source": "https://eventosterceira.pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Centro Interpretativo de Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "m-sica-ao-vivo-low-key-ac-stico",
-      "name": "Música ao vivo: Low Key (acústico)",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-11-27",
-      "area": "The Garden Club, Angra do Heroísmo",
-      "venue": "The Garden Club",
-      "description": "Os Low Key atuam em formato acústico no The Garden Club na sexta-feira, 27 de novembro de 2026, a partir das 20:00. O clube tem música ao vivo às sextas-feiras.",
-      "source": "https://www.instagram.com/thegardenclub.angra/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "The Garden Club",
       "image": ""
     },
     {
