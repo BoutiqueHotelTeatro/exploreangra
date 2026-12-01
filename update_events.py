@@ -21,6 +21,16 @@ def txt(value):
     if isinstance(value, list): return ", ".join(filter(None, (txt(x) for x in value)))
     return str(value or "")
 
+def safe_event_url(value, fallback):
+    try:
+        candidate = urljoin(fallback, str(value or ""))
+        parsed = urlparse(candidate)
+        if parsed.scheme in ("http", "https") and parsed.netloc:
+            return candidate
+    except ValueError:
+        pass
+    return fallback
+
 def walk_events(obj):
     if isinstance(obj, dict):
         types = obj.get("@type", [])
@@ -62,10 +72,10 @@ def parse_page(url, label, session):
             events.append({
                 "id": re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")[:80],
                 "name": name, "category": "Events", "period": "dated" if start else "recurring",
-                "date": start[:10] if start else "Date to be confirmed", "area": area or "Terceira Island",
+                "date": start if start else "Date to be confirmed", "area": area or "Terceira Island",
                 "venue": venue or area or "Terceira Island",
                 "description": BeautifulSoup(txt(event.get("description")), "html.parser").get_text(" ", strip=True)[:900],
-                "source": urljoin(url, str(link)), "sourceLabel": label,
+                "source": safe_event_url(link, url), "sourceLabel": label,
                 "map": venue or area or "Terceira Island, Azores", "image": str(image or "")
             })
     return events, soup

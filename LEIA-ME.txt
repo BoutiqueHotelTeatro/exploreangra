@@ -11,7 +11,7 @@ ATUALIZAÇÃO AUTOMÁTICA DA AGENDA (GitHub Pages)
 - O workflow .github/workflows/update-events.yml verifica as fontes diariamente às 05:23 UTC e publica novamente o site.
 - O script scripts/update_events.py importa eventos estruturados (schema.org/Event) que identifiquem claramente Terceira; a cobertura depende dos dados públicos que cada agenda disponibiliza.
 - A página eventos.html / eventos-en.html mostra a hora da última verificação e o número de eventos importados. Se uma fonte não disponibilizar dados estruturados, a página mantém a lista integrada e avisa que pode estar desatualizada.
-- Para ativar: carregue todo o conteúdo desta pasta para o repositório GitHub; em Settings > Pages escolha Source: GitHub Actions. Em Actions, ative os workflows e execute manualmente “Daily events refresh and GitHub Pages deploy” uma vez para testar.
+- Para ativar: carregue todo o conteúdo desta pasta para o repositório GitHub; em Settings > Pages escolha Source: GitHub Actions. Em Actions, ative os workflows e execute manualmente “Update events” uma vez para testar.
 - O workflow usa GitHub Actions e faz o deploy via Pages Actions; não é necessário guardar tokens adicionais.
 
 - Lista de eventos: os eventos mostrados em eventos.html / eventos-en.html estão no ficheiro events-data.js (cada evento tem nome, data, hora, local, descrição em PT e EN). Os eventos passados são ocultados automaticamente. Para atualizar a lista, edite esse ficheiro ou peça uma nova atualização; o workflow diário continua a juntar eventos novos que encontre em data/events-feed.json.
