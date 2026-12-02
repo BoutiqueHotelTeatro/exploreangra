@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T03:32:33+00:00",
+  "generatedAt": "2026-12-02T00:00:49+00:00",
   "timezone": "UTC",
   "scope": "Terceira, Azores",
   "sourcesChecked": [
@@ -12,12 +12,12 @@
     {
       "url": "https://eventosterceira.pt/pt/special/",
       "ok": true,
-      "structuredEvents": 89
+      "structuredEvents": 86
     },
     {
       "url": "https://eventosterceira.pt/pt/",
       "ok": true,
-      "structuredEvents": 2
+      "structuredEvents": 3
     },
     {
       "url": "https://angradoheroismo.pt/eventos/",
@@ -559,90 +559,6 @@
       "source": "https://eventosterceira.pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Casa do Sal",
-      "image": ""
-    },
-    {
-      "id": "home-alone-in-concert-filarm-nica-rainha-santa-isabel-das-doze-ribeiras",
-      "name": "Home Alone in Concert — Filarmónica Rainha Santa Isabel das Doze Ribeiras",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-01T15:00:00",
-      "area": "Terceira Island",
-      "venue": "Teatro Angrense",
-      "description": "Screening of the film Home Alone with live soundtrack performed by Filarmónica Rainha Santa Isabel das Doze Ribeiras on 1 December 2026 at 15:00 at Teatro Angrense. Tickets on sale from 9 November 2026.",
-      "source": "https://www.instagram.com/angradoheroismo/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Teatro Angrense",
-      "image": ""
-    },
-    {
-      "id": "sozinho-em-casa-em-concerto-filarm-nica-rainha-santa-isabel-das-doze-ribeiras",
-      "name": "Sozinho em Casa em Concerto — Filarmónica Rainha Santa Isabel das Doze Ribeiras",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-01T15:00:00",
-      "area": "Terceira Island",
-      "venue": "Teatro Angrense",
-      "description": "Exibição do filme «Sozinho em Casa» com banda sonora ao vivo pela Filarmónica Rainha Santa Isabel das Doze Ribeiras, no dia 1 de dezembro de 2026, às 15h00, no Teatro Angrense. Bilhetes à venda a partir de 9 de novembro de 2026.",
-      "source": "https://www.instagram.com/angradoheroismo/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Teatro Angrense",
-      "image": ""
-    },
-    {
-      "id": "concert-ecos-de-bel-m",
-      "name": "Concert: Ecos de Belém",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-01T18:30:00",
-      "area": "Terceira Island",
-      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
-      "description": "The Centro Cultural e de Congressos de Angra do Heroísmo hosts, on December 1, 2026, Tuesday, at 6:30 p.m., the concert «Ecos de Belém – Uma Viagem Musical pela Magia do Natal». The performance features the flute class of professor Rodrigo Lima, Luana Rocha as guest, and Fernando Martinho as accompanying pianist, offering a musical moment dedicated to celebrating the Christmas season. Free admission.",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "concerto-ecos-de-bel-m",
-      "name": "Concerto: Ecos de Belém",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-01T18:30:00",
-      "area": "Terceira Island",
-      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
-      "description": "O Centro Cultural e de Congressos de Angra do Heroísmo acolhe, no dia 1 de dezembro de 2026, terça-feira, às 18h30, o concerto «Ecos de Belém – Uma Viagem Musical pela Magia do Natal». O espetáculo conta com a participação da classe de flauta do professor Rodrigo Lima, de Luana Rocha como convidada e de Fernando Martinho como pianista acompanhador, proporcionando um momento musical dedicado à celebração da quadra natalícia. Entrada livre.",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "book-launch-n-o-f-cil-deixar-de-ser-outono",
-      "name": "Book launch: «Não é Fácil Deixar de Ser Outono»",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-01T20:30:00",
-      "area": "Terceira Island",
-      "venue": "Centro Interpretativo de Angra do Heroísmo",
-      "description": "The Angra do Heroísmo Interpretation Centre will host the launch of the book «Não é Fácil Deixar de Ser Outono», by José Júlio Rocha, on Tuesday, 1 December 2026, at 8:30 p.m. Part of the 1st edition of Monte Brasil Festival – International Literature and History Festival, the event will feature presentations by Joel Neto and Marta Cruz, in a gathering that invites attendees to discover a new work and engage in dialogue around literature. Free entry.",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Centro Interpretativo de Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "lan-amento-de-livro-n-o-f-cil-deixar-de-ser-outono",
-      "name": "Lançamento de livro: «Não é Fácil Deixar de Ser Outono»",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-01T20:30:00",
-      "area": "Terceira Island",
-      "venue": "Centro Interpretativo de Angra do Heroísmo",
-      "description": "O Centro Interpretativo de Angra do Heroísmo acolhe, no dia 1 de dezembro de 2026, terça-feira, às 20h30, o lançamento do livro «Não é Fácil Deixar de Ser Outono», de José Júlio Rocha. Integrada na 1.ª edição do Monte Brasil Festival – Festival Internacional de Literatura e História, a iniciativa contará com a apresentação de Joel Neto e Marta Cruz, num encontro que convida à descoberta de uma nova obra e ao diálogo em torno da literatura. Entrada livre.",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Centro Interpretativo de Angra do Heroísmo",
       "image": ""
     },
     {
