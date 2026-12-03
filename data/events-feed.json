@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T00:00:49+00:00",
+  "generatedAt": "2026-12-03T05:16:59+00:00",
   "timezone": "UTC",
   "scope": "Terceira, Azores",
   "sourcesChecked": [
@@ -12,7 +12,7 @@
     {
       "url": "https://eventosterceira.pt/pt/special/",
       "ok": true,
-      "structuredEvents": 86
+      "structuredEvents": 91
     },
     {
       "url": "https://eventosterceira.pt/pt/",
@@ -576,20 +576,6 @@
       "image": ""
     },
     {
-      "id": "cinema-la-bola-negra",
-      "name": "Cinema: La Bola Negra",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-02T21:00:00",
-      "area": "Terceira Island",
-      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
-      "description": "𝙇𝙖 𝘽𝙤𝙡𝙖 𝙉𝙚𝙜𝙧𝙖 conta as histórias interligadas de três homens em três épocas diferentes. Três vidas intimamente ligadas pela sexualidade e pelo desejo, pela dor e pela herança, e por uma das últimas obras inacabadas de Federico García Lorca. Se a obra de García Lorca traçou o rumo da cultura queer até aos dias de hoje, a iconografia do seu martírio e o peso do trauma biográfico a ele associado, são feridas abertas que transbordam essa linhagem cultural. La Bola Negra é talvez a mais exuberante…",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
-      "image": ""
-    },
-    {
       "id": "azul-verde-basalto",
       "name": "Azul Verde Basalto",
       "category": "Events",
@@ -685,6 +671,34 @@
       "source": "https://www.instagram.com/twinstheclub/",
       "sourceLabel": "Eventos Terceira",
       "map": "Twins The Club",
+      "image": ""
+    },
+    {
+      "id": "viii-bio-feira",
+      "name": "VIII Bio Feira",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-04",
+      "area": "Terceira Island",
+      "venue": "Parque Multisectorial da Ilha Terceira",
+      "description": "📅 Data: 4 a 6 de dezembro de 2026 🕒 Horário: Conforme programa 📍 Local: Parque Multissetorial da Ilha Terceira 🎟️ Preço: Não especificado A VIII Bio Feira convida todos a descobrir e refletir sobre os Açores de amanhã, num evento de três dias dedicado à sustentabilidade e à agricultura biológica. O Parque Multissetorial da Ilha Terceira transforma-se num espaço de encontro e descoberta, com Mercado Bio, restauração, música, workshops, palestras e diversas atividades para todas as idades. Uma…",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Parque Multisectorial da Ilha Terceira",
+      "image": ""
+    },
+    {
+      "id": "viii-organic-fair",
+      "name": "VIII Organic Fair",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-04",
+      "area": "Terceira Island",
+      "venue": "Parque Multisectorial da Ilha Terceira",
+      "description": "📅 Date: December 4 to 6, 2026 🕒 Hours: According to the program 📍 Location: Parque Multissetorial da Ilha Terceira 🎟️ Price: Not specified The VIII Organic Fair invites everyone to discover and reflect on the Azores of tomorrow, in a three-day event dedicated to sustainability and organic farming. Parque Multissetorial da Ilha Terceira becomes a space for meeting and discovery, with an Organic Market, food, music, workshops, talks and various activities for all ages. A…",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Parque Multisectorial da Ilha Terceira",
       "image": ""
     },
     {
@@ -1052,6 +1066,20 @@
       "image": ""
     },
     {
+      "id": "os-gatos-da-cidade",
+      "name": "Os Gatos da Cidade",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-06T16:30:00",
+      "area": "Terceira Island",
+      "venue": "Auditório Ramo Grande - Açores",
+      "description": "",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Auditório Ramo Grande - Açores",
+      "image": ""
+    },
+    {
       "id": "os-gatos-da-cidade-uma-cidade-para-todos",
       "name": "Os Gatos da Cidade - Uma Cidade para Todos",
       "category": "Events",
@@ -1063,6 +1091,20 @@
       "source": "https://eventosterceira.pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Auditório do Ramo Grande",
+      "image": ""
+    },
+    {
+      "id": "the-city-cats",
+      "name": "The City Cats",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-06T16:30:00",
+      "area": "Terceira Island",
+      "venue": "Auditório Ramo Grande - Açores",
+      "description": "",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Auditório Ramo Grande - Açores",
       "image": ""
     },
     {
@@ -1402,6 +1444,20 @@
       "image": ""
     },
     {
+      "id": "os-gatos-da-cidade-uma-cidade-para-todos",
+      "name": "OS GATOS DA CIDADE... Uma Cidade para Todos!",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-13T16:30:00",
+      "area": "Angra do Heroísmo",
+      "venue": "Teatro Angrense",
+      "description": "The city wakes in the half-light and, in the shadows, all the feline communities are hiding. First we meet the Velvet Cats, the aristocracy who occupy the noble, clean and safe centre. Then the Alley Cats, mischievous, cunning and unpredictable. Next, the Rooftop Cats, free and united, for whom no one dances alone. On the fringes, almost invisible, are the Little Kittens and their Little Brothers, the city’s tenderness and fragility.",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Teatro Angrense",
+      "image": ""
+    },
+    {
       "id": "batukes-um-dia-de-natal",
       "name": "BATUKES – UM DIA DE NATAL",
       "category": "Events",
@@ -1483,6 +1539,34 @@
       "source": "https://eventosterceira.pt/pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "image": ""
+    },
+    {
+      "id": "in-search-of-violante",
+      "name": "IN SEARCH OF VIOLANTE",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-18T21:30:00",
+      "area": "Terceira Island",
+      "venue": "C.C.C. Angra Do Heroísmo - Grande Auditório",
+      "description": "",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "C.C.C. Angra Do Heroísmo - Grande Auditório",
+      "image": ""
+    },
+    {
+      "id": "procura-de-violante",
+      "name": "À PROCURA DE VIOLANTE",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-18T21:30:00",
+      "area": "Terceira Island",
+      "venue": "C.C.C. Angra Do Heroísmo - Grande Auditório",
+      "description": "",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "C.C.C. Angra Do Heroísmo - Grande Auditório",
       "image": ""
     },
     {
@@ -1665,6 +1749,20 @@
       "source": "https://eventosterceira.pt/pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Paços do Concelho de Angra do Heroísmo",
+      "image": ""
+    },
+    {
+      "id": "ast-rix-o-reino-da-n-bia",
+      "name": "ASTÉRIX: O REINO DA NÚBIA",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-20T15:00:00",
+      "area": "Terceira Island",
+      "venue": "Auditório Ramo Grande - Açores",
+      "description": "Os irredutíveis gauleses são transformados em crianças inofensivas quando um raro elixir dajuventude cai acidentalmente na poção mágica. Para encontrarem o antídoto e salvarem a aldeiado ataque dos romanos, Astérix e Obélix embarcam numa louca aventura até ao reino distanteda Núbia",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Auditório Ramo Grande - Açores",
       "image": ""
     },
     {
@@ -1861,6 +1959,34 @@
       "source": "https://eventosterceira.pt/pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Paços do Concelho de Angra do Heroísmo",
+      "image": ""
+    },
+    {
+      "id": "mega-new-year-s-eve-2027",
+      "name": "MEGA NEW YEAR’S EVE 2027",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-31T23:00:00",
+      "area": "Angra do Heroísmo",
+      "venue": "Praça De Toiros Ilha Terceira",
+      "description": "",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Praça De Toiros Ilha Terceira",
+      "image": ""
+    },
+    {
+      "id": "mega-rev-illon-2027",
+      "name": "MEGA REVÉILLON 2027",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-31T23:00:00",
+      "area": "Angra do Heroísmo",
+      "venue": "Praça De Toiros Ilha Terceira",
+      "description": "",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Praça De Toiros Ilha Terceira",
       "image": ""
     },
     {
