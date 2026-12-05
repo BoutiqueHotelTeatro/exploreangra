@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T06:07:00+00:00",
+  "generatedAt": "2026-12-05T14:31:10+00:00",
   "timezone": "UTC",
   "scope": "Terceira, Azores",
   "sourcesChecked": [
@@ -282,34 +282,6 @@
       "image": ""
     },
     {
-      "id": "a-thousand-santa-clauses-exhibition",
-      "name": "A Thousand Santa Clauses - Exhibition",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-11-22",
-      "area": "Terceira Island",
-      "venue": "Casa do Sal",
-      "description": "From 22 November to 4 December, Casa do Sal hosts Mil Pais Natais, an exhibition from Ana Pereira's collection with dozens of Santa Claus figures in clay, wood, fabric, glass, metal and other materials. Free admission.",
-      "source": "https://www.instagram.com/p/DfwaOONAvXG/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Casa do Sal",
-      "image": ""
-    },
-    {
-      "id": "mil-pais-natais-exposi-o",
-      "name": "Mil Pais Natais - Exposição",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-11-22",
-      "area": "Terceira Island",
-      "venue": "Casa do Sal",
-      "description": "De 22 de novembro a 4 de dezembro, a Casa do Sal recebe Mil Pais Natais, uma exposição da coleção de Ana Pereira, com dezenas de representações do Pai Natal em barro, madeira, vidro, tecido, metal e outros materiais. Entrada livre.",
-      "source": "https://www.instagram.com/p/DfwaOONAvXG/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Casa do Sal",
-      "image": ""
-    },
-    {
       "id": "exhibition-by-s-vila-on-view-until-21-december",
       "name": "Exhibition by Sá-Vila (on view until 21 December)",
       "category": "Events",
@@ -534,6 +506,34 @@
       "image": ""
     },
     {
+      "id": "curiosity-showcase-adams-cell-counter",
+      "name": "Curiosity Showcase: Adams Cell Counter",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-01",
+      "area": "Angra do Heroísmo",
+      "venue": "Museu de Angra do Heroísmo",
+      "description": "The museum's Curiosity Showcase series presents a cell counter made by the American company Clay-Adams Co. Inc. The instrument could count and record eight types of blood cells using individual keys and dedicated readouts. From the 1970s and 1980s onward, faster and more practical systems put such counters out of general use. The piece belongs to the Science and Technology Management Unit of the Museum of Angra do Heroísmo, held in the Dr. Henrique Henriques Flores laboratory reserve. Displayed in the Edifício de São Francisco, Sala Memórias, until 3 January 2027, during museum opening hours. Entry with ticket purchase.",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Museu de Angra do Heroísmo",
+      "image": ""
+    },
+    {
+      "id": "vitrine-de-curiosidades-contador-de-c-lulas-adams",
+      "name": "Vitrine de Curiosidades – Contador de Células Adams",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-01",
+      "area": "Angra do Heroísmo",
+      "venue": "Museu de Angra do Heroísmo",
+      "description": "A rubrica Vitrine de Curiosidades do Museu de Angra do Heroísmo apresenta um contador de células produzido pela empresa norte-americana Clay-Adams Co. Inc. Este equipamento permitia contar e registar oito tipos de células sanguíneas, através de teclas individuais e visores próprios. A partir das décadas de 1970 e 1980, a introdução de sistemas mais rápidos e práticos contribuiu para que estes contadores deixassem de ter um uso generalizado. A peça integra a Unidade de Gestão de Ciência e Tecnologia do Museu de Angra do Heroísmo, na reserva Laboratório Dr. Henrique Henriques Flores. Exibida no Edifício de São Francisco, Sala Memórias, até 3 de janeiro de 2027, durante o horário de funcionamento do museu. Acesso mediante aquisição de ingresso.",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Museu de Angra do Heroísmo",
+      "image": ""
+    },
+    {
       "id": "oficina-fios-de-natal-ornamentos-natal-cios-em-tecelagem",
       "name": "Oficina Fios de Natal - ornamentos natalícios em tecelagem",
       "category": "Events",
@@ -587,48 +587,6 @@
       "source": "https://eventosterceira.pt/pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "azor-brass-festival-2026",
-      "name": "Azor Brass Festival 2026",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-04",
-      "area": "Terceira Island",
-      "venue": "Angra do Heroísmo",
-      "description": "📅 4, 5 and 6 December 2026 🕒 Times as per programme to be announced 📍 Angra do Heroísmo — Terceira Island The city of Angra do Heroísmo hosts the first edition of the Azor Brass Festival — International Festival of Brass Bands of the Azores, an event dedicated to street music, celebration and culture. For three days, regional, national and international brass bands will gather on Terceira Island, providing moments of musical entertainment and celebration. The festival aims to promote brass band music…",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "azorbrass-festival-2026-1-festival-internacional-de-charangas-dos-a-ores",
-      "name": "Azorbrass Festival 2026 – 1.º Festival Internacional de Charangas dos Açores",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-04",
-      "area": "Terceira Island",
-      "venue": "Praça Velha, Angra do Heroísmo",
-      "description": "📅 Data: 4, 5 e 6 de dezembro 🕒 Hora: A anunciar 📍 Local: Praça Velha, Angra do Heroísmo Azorbrass Festival 2026 – 1.º Festival Internacional de Charangas dos Açores A Azorbrass Charanga e a Associação Recreativa e Cultural Azorbrass (ARCAB) apresentam o Azorbrass Festival 2026, o 1.º Festival Internacional de Charangas dos Açores, que durante três dias levará música, animação e muita energia à Praça Velha, em Angra do Heroísmo, integrado na programação do Mercado de Natal. O festival reunirá…",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Praça Velha, Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "azorbrass-festival-2026-1st-international-brass-band-festival-of-the-azores",
-      "name": "Azorbrass Festival 2026 – 1st International Brass Band Festival of the Azores",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-04",
-      "area": "Terceira Island",
-      "venue": "Praça Velha, Angra do Heroísmo",
-      "description": "📅 Date: December 4, 5 and 6 🕒 Time: To be announced 📍 Location: Praça Velha, Angra do Heroísmo Azorbrass Festival 2026 – 1st International Brass Band Festival of the Azores Azorbrass Charanga and the Azorbrass Recreational and Cultural Association (ARCAB) present Azorbrass Festival 2026, the 1st International Brass Band Festival of the Azores, which over three days will bring music, entertainment and lots of energy to Praça Velha, in Angra do Heroísmo, as part of the Christmas Market programme. The festival will bring together…",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Praça Velha, Angra do Heroísmo",
       "image": ""
     },
     {
@@ -1245,6 +1203,34 @@
       "source": "https://eventosterceira.pt/pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "image": ""
+    },
+    {
+      "id": "84-anivers-rio-do-instituto-hist-rico-da-ilha-terceira-e-entrega-do-pr-mio-de-m-",
+      "name": "84.º Aniversário do Instituto Histórico da Ilha Terceira e entrega do Prémio de Mérito IHIT 2026",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-09T20:00:00",
+      "area": "Praça Velha, Angra do Heroísmo, 9701-857",
+      "venue": "Paços do Concelho de Angra do Heroísmo",
+      "description": "O Salão Nobre dos Paços do Concelho acolhe, no dia 9 de dezembro de 2026, quarta-feira, às 20h00, a cerimónia comemorativa do 84.º aniversário do Instituto Histórico da Ilha Terceira, promovida pelo Município de Angra do Heroísmo e pelo Instituto Histórico da Ilha Terceira. A iniciativa assinala o percurso e o contributo desta instituição para o estudo, a preservação e a divulgação da história e do património cultural da ilha Terceira, integrando igualmente a entrega do Prémio de Mérito IHIT…",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Paços do Concelho de Angra do Heroísmo",
+      "image": ""
+    },
+    {
+      "id": "84th-anniversary-of-instituto-hist-rico-da-ilha-terceira-and-presentation-of-the",
+      "name": "84th Anniversary of Instituto Histórico da Ilha Terceira and presentation of the IHIT 2026 Merit Award",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-09T20:00:00",
+      "area": "Praça Velha, Angra do Heroísmo, 9701-857",
+      "venue": "Paços do Concelho de Angra do Heroísmo",
+      "description": "Salão Nobre dos Paços do Concelho hosts, on December 9, 2026, Wednesday, at 8:00 p.m., the ceremony celebrating the 84th anniversary of Instituto Histórico da Ilha Terceira, promoted by Município de Angra do Heroísmo and Instituto Histórico da Ilha Terceira. The event marks the history and contribution of this institution to the study, preservation and promotion of the history and cultural heritage of Terceira Island, and also includes the presentation of the IHIT Merit Award…",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Paços do Concelho de Angra do Heroísmo",
       "image": ""
     },
     {
@@ -2197,6 +2183,34 @@
       "source": "https://eventosterceira.pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Auditório do Ramo Grande",
+      "image": ""
+    },
+    {
+      "id": "carnaval-s-nior-2027-no-teatro-angrense",
+      "name": "Carnaval Sénior 2027 no Teatro Angrense",
+      "category": "Events",
+      "period": "dated",
+      "date": "2027-01-23T16:00:00",
+      "area": "Terceira Island",
+      "venue": "Teatro Angrense",
+      "description": "O Teatro Angrense acolhe, nos dias 23 de janeiro de 2027, sábado, às 17h00, e 24 de janeiro de 2027, domingo, às 16h00, o Carnaval Sénior 2027, que se estreia neste emblemático espaço cultural de Angra do Heroísmo. Entrada gratuita, mediante levantamento obrigatório de bilhete, limitado a 5 bilhetes por pessoa e por dia. Levantamento de bilhetes Bilhetes disponíveis a partir de 11 de janeiro de 2027. Locais de levantamento Centro de Atendimento Integrado da Câmara Municipal de Angra do…",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Teatro Angrense",
+      "image": ""
+    },
+    {
+      "id": "senior-carnival-2027-at-teatro-angrense",
+      "name": "Senior Carnival 2027 at Teatro Angrense",
+      "category": "Events",
+      "period": "dated",
+      "date": "2027-01-23T16:00:00",
+      "area": "Terceira Island",
+      "venue": "Teatro Angrense",
+      "description": "Teatro Angrense hosts, on 23 January 2027, Saturday, at 17:00, and 24 January 2027, Sunday, at 16:00, Senior Carnival 2027, making its debut in this iconic cultural venue in Angra do Heroísmo. Free admission, with mandatory ticket collection, limited to 5 tickets per person and per day. Ticket collection Tickets available from 11 January 2027. Ticket collection locations Integrated Customer Service Centre of the Municipal Council of Angra do…",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Teatro Angrense",
       "image": ""
     },
     {
