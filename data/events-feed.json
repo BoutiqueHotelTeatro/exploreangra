@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T17:15:29+00:00",
+  "generatedAt": "2026-12-08T16:54:24+00:00",
   "timezone": "UTC",
   "scope": "Terceira, Azores",
   "sourcesChecked": [
@@ -12,7 +12,7 @@
     {
       "url": "https://eventosterceira.pt/pt/special/",
       "ok": true,
-      "structuredEvents": 79
+      "structuredEvents": 77
     },
     {
       "url": "https://eventosterceira.pt/pt/",
@@ -492,48 +492,6 @@
       "image": ""
     },
     {
-      "id": "cinema-ebenezer-um-conto-de-natal",
-      "name": "Cinema: Ebenezer — Um Conto de Natal",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-03T21:00:00",
-      "area": "Terceira Island",
-      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
-      "description": "Em novembro, Johnny Depp dá vida a Ebenezer Scrooge numa nova abordagem de «Um Conto de Natal». Conhecemos o nome desta personagem, mas pouco sabemos da sua verdadeira história. Realizado por Ti West, «Ebenezer: Um Conto de Natal» conta ainda com Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy, Tramell Tillman e Ian McKellen. Em exibição: 3, 5, 6 e 7 de dezembro de 2026, às 21h00, no Centro Cultural e de Congressos de…",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "500-anos-do-poeta-pintor-jer-nimo-corte-real",
-      "name": "500 Anos do Poeta-Pintor Jerónimo Corte-Real",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-07T17:00:00",
-      "area": "Terceira Island",
-      "venue": "Núcleo de História Militar Manuel Coelho Baptista de Lima",
-      "description": "📅 Data: 7 de dezembro de 2026 🕒 Hora: 17:00 📍 Local: Núcleo de História Militar Manuel Coelho Baptista de Lima No âmbito das comemorações dos 600 anos da Descoberta dos Açores, o Museu de Angra do Heroísmo, em parceria com a Secretaria Regional dos Assuntos Parlamentares e Comunidades e a Santa Casa da Misericórdia de Angra do Heroísmo, promove uma palestra pelo historiador de arte Vítor Serrão. A sessão será dedicada a Jerónimo Corte-Real, poeta e pintor, figura maior do humanismo…",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Núcleo de História Militar Manuel Coelho Baptista de Lima",
-      "image": ""
-    },
-    {
-      "id": "500-years-of-the-poet-painter-jer-nimo-corte-real",
-      "name": "500 Years of the Poet-Painter Jerónimo Corte-Real",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-07T17:00:00",
-      "area": "Terceira Island",
-      "venue": "Núcleo de História Militar Manuel Coelho Baptista de Lima",
-      "description": "📅 Date: 7 December 2026 🕒 Time: 17:00 📍 Location: Núcleo de História Militar Manuel Coelho Baptista de Lima As part of the celebrations marking the 600th anniversary of the Discovery of the Azores, Museu de Angra do Heroísmo, in partnership with the Secretaria Regional dos Assuntos Parlamentares e Comunidades and Santa Casa da Misericórdia de Angra do Heroísmo, is hosting a lecture by art historian Vítor Serrão. The session will be dedicated to Jerónimo Corte-Real, poet and painter, a leading figure of humanism…",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Núcleo de História Militar Manuel Coelho Baptista de Lima",
-      "image": ""
-    },
-    {
       "id": "experimenta-cer-mica-inicia-o",
       "name": "EXPERIMENTA CERÂMICA - Iniciação",
       "category": "Events",
@@ -559,90 +517,6 @@
       "source": "https://www.instagram.com/p/Df4-VJ4FurA/",
       "sourceLabel": "Eventos Terceira",
       "map": "Casa do Sal",
-      "image": ""
-    },
-    {
-      "id": "ecos-do-atl-ntico-a-nova-ordem-mundial-vista-por-s-rgio-furtado",
-      "name": "Ecos do Atlântico – A Nova Ordem Mundial vista por… Sérgio Furtado",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-07T19:00:00",
-      "area": "Terceira Island",
-      "venue": "Núcleo de História Militar Manuel Coelho Baptista de Lima",
-      "description": "📅 Data: 7 de dezembro de 2026 🕒 Hora: 19:00 📍 Local: Núcleo de História Militar Manuel Coelho Baptista de Lima No âmbito do ciclo de conferências Ecos do Atlântico, promovido pelo Grémio do Atlântico, o jornalista Sérgio Furtado, repórter e enviado especial da CNN Portugal, estará à conversa com o Coronel Carlos Mendes Dias, comentador de assuntos militares e de geopolítica. Num formato que inverte os papéis habitualmente desempenhados pelos intervenientes, a sessão propõe uma reflexão sobre as…",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Núcleo de História Militar Manuel Coelho Baptista de Lima",
-      "image": ""
-    },
-    {
-      "id": "ecos-do-atl-ntico-the-new-world-order-as-seen-by-s-rgio-furtado",
-      "name": "Ecos do Atlântico – The New World Order as seen by… Sérgio Furtado",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-07T19:00:00",
-      "area": "Terceira Island",
-      "venue": "Núcleo de História Militar Manuel Coelho Baptista de Lima",
-      "description": "📅 Date: 7 December 2026 🕒 Time: 19:00 📍 Location: Núcleo de História Militar Manuel Coelho Baptista de Lima As part of the Ecos do Atlântico lecture series, organised by Grémio do Atlântico, journalist Sérgio Furtado, reporter and special correspondent for CNN Portugal, will be in conversation with Colonel Carlos Mendes Dias, commentator on military affairs and geopolitics. In a format that reverses the roles usually played by the participants, the session proposes a reflection on…",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Núcleo de História Militar Manuel Coelho Baptista de Lima",
-      "image": ""
-    },
-    {
-      "id": "commemorative-session-43rd-anniversary-of-the-inscription-of-the-central-zone-of",
-      "name": "Commemorative session: 43rd anniversary of the inscription of the Central Zone of Angra do Heroísmo on the UNESCO World Heritage List (1983-2026)",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-07T20:00:00",
-      "area": "Praça Velha, Angra do Heroísmo, 9701-857",
-      "venue": "Paços do Concelho de Angra do Heroísmo",
-      "description": "The City Hall will host, on Monday, December 7, 2026, at 8:00 p.m., the commemorative session marking the 43rd anniversary of the inscription of the Central Zone of Angra do Heroísmo on the UNESCO World Heritage List. The event marks this important international distinction, promoting reflection on the safeguarding and management of World Heritage through two presentations dedicated to the contemporary challenges of preservation and the experience of managing a heritage site in the…",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Paços do Concelho de Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "sess-o-comemorativa-43-anivers-rio-da-inscri-o-da-zona-central-de-angra-do-hero-",
-      "name": "Sessão comemorativa: 43.º aniversário da Inscrição da Zona Central de Angra do Heroísmo na Lista do Património Mundial da UNESCO (1983-2026)",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-07T20:00:00",
-      "area": "Praça Velha, Angra do Heroísmo, 9701-857",
-      "venue": "Paços do Concelho de Angra do Heroísmo",
-      "description": "Os Paços do Concelho acolhem, no dia 7 de dezembro de 2026, segunda-feira, às 20h00, a sessão comemorativa do 43.º aniversário da Inscrição da Zona Central de Angra do Heroísmo na Lista do Património Mundial da UNESCO. A iniciativa assinala esta importante distinção internacional, promovendo a reflexão sobre a salvaguarda e a gestão do Património Mundial, através de duas intervenções dedicadas aos desafios contemporâneos da preservação e à experiência de gestão de um sítio patrimonial na…",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Paços do Concelho de Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "album-launch-bwf-ao-vivirtual-bruno-walter-friends",
-      "name": "Album Launch: «BWF ao VIVirtual» — Bruno Walter & Friends",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-07T22:00:00",
-      "area": "Angra do Heroísmo",
-      "venue": "Casa do Sal / Oficina d'Angra",
-      "description": "Bruno Walter & Friends present the album «BWF ao VIVirtual» with Paulo Cunha and Duarte Silva at Casa do Sal on 7 December 2026, closing with a DJ session by Paulo Cunha. Free admission. Start time (22:00) per co-performer flyer (https://www.instagram.com/p/DgifWyao0r1/); the main venue post omits the time.",
-      "source": "https://www.instagram.com/p/DgiGbj1lmey/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Casa do Sal / Oficina d'Angra",
-      "image": ""
-    },
-    {
-      "id": "apresenta-o-do-lbum-bwf-ao-vivirtual-bruno-walter-friends",
-      "name": "Apresentação do álbum «BWF ao VIVirtual» — Bruno Walter & Friends",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-07T22:00:00",
-      "area": "Angra do Heroísmo",
-      "venue": "Casa do Sal / Oficina d'Angra",
-      "description": "Bruno Walter & Friends apresentam o álbum «BWF ao VIVirtual» com Paulo Cunha e Duarte Silva na Casa do Sal a 7 de dezembro de 2026, encerrando com DJ Session de Paulo Cunha. Entrada livre. Hora de início (22h00) indicada no cartaz de co-intérprete (https://www.instagram.com/p/DgifWyao0r1/); a publicação principal do espaço omite a hora.",
-      "source": "https://www.instagram.com/p/DgiGbj1lmey/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Casa do Sal / Oficina d'Angra",
       "image": ""
     },
     {
@@ -954,6 +828,20 @@
       "image": ""
     },
     {
+      "id": "guided-visit-olhar-de-perto-painting-on-copper",
+      "name": "Guided visit: «Olhar de Perto» – Painting on copper",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-12T15:00:00",
+      "area": "Terceira Island",
+      "venue": "Centro Interpretativo de Angra do Heroísmo",
+      "description": "The Centro Interpretativo de Angra do Heroísmo welcomes, on December 12, 2026, Saturday, at 15h00, the third and final session of the year of the «Olhar de Perto» initiative, dedicated to an interesting painting on copper of Flemish provenance, which bears the signature or inscription «P. P. Rubens» on the reverse. The activity is part of the Ars Conservatio project, dedicated to the research, conservation and restoration of cultural assets, and aims to deepen the study of pieces from the «Coleção Francisco…",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Centro Interpretativo de Angra do Heroísmo",
+      "image": ""
+    },
+    {
       "id": "visita-guiada-litanias-da-concei-o",
       "name": "Visita Guiada – Litanias da Conceição",
       "category": "Events",
@@ -965,6 +853,20 @@
       "source": "https://eventosterceira.pt/pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Igreja de Nossa Senhora da Guia – Museu de Angra do Heroísmo",
+      "image": ""
+    },
+    {
+      "id": "visita-orientada-olhar-de-perto-pintura-sobre-cobre",
+      "name": "Visita orientada: «Olhar de Perto» – Pintura sobre cobre",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-12T15:00:00",
+      "area": "Terceira Island",
+      "venue": "Centro Interpretativo de Angra do Heroísmo",
+      "description": "O Centro Interpretativo de Angra do Heroísmo acolhe, no dia 12 de dezembro de 2026, sábado, às 15h00, a terceira e última sessão do ano da iniciativa «Olhar de Perto», dedicada a uma interessante pintura sobre cobre de procedência flamenga, que apresenta no reverso a assinatura ou inscrição «P. P. Rubens». A atividade integra o projeto Ars Conservatio, dedicado à investigação, conservação e restauração de bens culturais, e pretende aprofundar o estudo das peças da coleção «Coleção Francisco…",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Centro Interpretativo de Angra do Heroísmo",
       "image": ""
     },
     {
@@ -1542,6 +1444,20 @@
       "image": ""
     },
     {
+      "id": "cavalo-selvagem-nove",
+      "name": "CAVALO SELVAGEM NOVE",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-26T21:00:00",
+      "area": "Terceira Island",
+      "venue": "C.C.C. Angra Do Heroísmo - Pequeno Auditório",
+      "description": "No Chile de 1973, pouco antes do golpe militar que derrubou o governo eleito, dois agentes da CIA, Chris (John Malkovich) e Lee (Sam Rockwell) são enviados de Santiago para a Ilha de Páscoa pelo chefe de serviço, MJ (Steve Buscemi). Entre as famosas estátuas da ilha, os parceiros de longa data navegam entre passados obscuros e conspirações do presente. Ao mesmo tempo, o encontro com duas estudantes progressistas (Mariana di Girolamo e Ailín Salas) inicia um embate psicológico repleto de…",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "C.C.C. Angra Do Heroísmo - Pequeno Auditório",
+      "image": ""
+    },
+    {
       "id": "https-www-youtube-com-watch-v-wdn0qtuq-lq",
       "name": "https://www.youtube.com/watch?v=WdN0qTUQ_lQ",
       "category": "Events",
@@ -1914,6 +1830,34 @@
       "area": "Terceira Island",
       "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
       "description": "O Centro Cultural e de Congressos de Angra do Heroísmo acolhe, no dia 30 de janeiro de 2027, sábado, às 21h30, o concerto «Rita Guerra – Voz & Piano». Num formato intimista, a cantora apresenta-se acompanhada ao piano, proporcionando ao público uma oportunidade de apreciar a sua voz e interpretação, num espetáculo que percorre uma carreira com mais de 30 anos dedicada à música. Nascida em Lisboa, Rita Guerra revelou desde cedo uma forte paixão pela música, tendo estudado piano antes de iniciar…",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "image": ""
+    },
+    {
+      "id": "acoustic-concert-angra-convida-miguel-gameiro-p-lo-norte",
+      "name": "Acoustic concert: Angra Convida Miguel Gameiro & Pólo Norte",
+      "category": "Events",
+      "period": "dated",
+      "date": "2027-02-20T21:30:00",
+      "area": "Terceira Island",
+      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "description": "The Centro Cultural e de Congressos de Angra do Heroísmo hosts, on Saturday, February 20, 2027, at 9:30 p.m., the acoustic concert «Angra Convida Miguel Gameiro & Pólo Norte». Led by vocalist and composer Miguel Gameiro, the project Pólo Norte has built, over more than three decades, a notable repertoire in Portuguese music, establishing itself as a reference in national pop rock. In this acoustic format, the audience is invited to revisit emblematic songs from a…",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "image": ""
+    },
+    {
+      "id": "concerto-ac-stico-angra-convida-miguel-gameiro-p-lo-norte",
+      "name": "Concerto acústico: Angra Convida Miguel Gameiro & Pólo Norte",
+      "category": "Events",
+      "period": "dated",
+      "date": "2027-02-20T21:30:00",
+      "area": "Terceira Island",
+      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "description": "O Centro Cultural e de Congressos de Angra do Heroísmo acolhe, no dia 20 de fevereiro de 2027, sábado, às 21h30, o concerto acústico «Angra Convida Miguel Gameiro & Pólo Norte». Liderado pelo vocalista e compositor Miguel Gameiro, o projeto Pólo Norte construiu, ao longo de mais de três décadas de percurso, um repertório marcante na música portuguesa, afirmando-se como uma referência do pop rock nacional. Neste formato acústico, o público é convidado a revisitar canções emblemáticas de uma…",
       "source": "https://eventosterceira.pt/pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
