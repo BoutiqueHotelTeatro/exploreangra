@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T16:54:24+00:00",
+  "generatedAt": "2026-12-09T19:07:56+00:00",
   "timezone": "UTC",
   "scope": "Terceira, Azores",
   "sourcesChecked": [
@@ -12,7 +12,7 @@
     {
       "url": "https://eventosterceira.pt/pt/special/",
       "ok": true,
-      "structuredEvents": 77
+      "structuredEvents": 75
     },
     {
       "url": "https://eventosterceira.pt/pt/",
@@ -517,62 +517,6 @@
       "source": "https://www.instagram.com/p/Df4-VJ4FurA/",
       "sourceLabel": "Eventos Terceira",
       "map": "Casa do Sal",
-      "image": ""
-    },
-    {
-      "id": "classical-music-season-concert",
-      "name": "Classical Music Season concert",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-08T18:00:00",
-      "area": "Angra do Heroísmo",
-      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
-      "description": "The municipal Advent Concert poster for the 2026 Classical Music Season announces the next concert on 8 December at 18:00, at CCCAH. The announcement does not identify the programme, performers or admission terms. Poster: https://i0.wp.com/angradoheroismo.pt/wp-content/uploads/2026/10/Cartaz-54.jpg?w=800&ssl=1",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "concert-trumpet-soprano-and-piano-trio-do-barroco-ao-contempor-neo",
-      "name": "Concert: Trumpet, Soprano and Piano Trio – «Do Barroco ao Contemporâneo»",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-08T18:00:00",
-      "area": "Terceira Island",
-      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
-      "description": "The Centro Cultural e de Congressos de Angra do Heroísmo welcomes, on 8 December 2026, Tuesday, at 18:00, the concert «Do Barroco ao Contemporâneo», part of the 2026 Classical Music Season. The event brings together Alla Lanova, soprano, Paulo Borges, trumpet, and Olga Lysa, piano, in a programme that explores different periods and musical styles, offering the audience a moment to enjoy and appreciate classical music. Free admission.",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "concerto-da-temporada-de-m-sica-cl-ssica",
-      "name": "Concerto da Temporada de Música Clássica",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-08T18:00:00",
-      "area": "Angra do Heroísmo",
-      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
-      "description": "O cartaz municipal do Concerto do Advento da Temporada de Música Clássica 2026 anuncia o próximo concerto a 8 de dezembro, às 18h00, no CCCAH. O anúncio não identifica o programa, os intérpretes ou as condições de entrada. Cartaz: https://i0.wp.com/angradoheroismo.pt/wp-content/uploads/2026/10/Cartaz-54.jpg?w=800&ssl=1",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "concerto-trio-de-trompete-soprano-e-piano-do-barroco-ao-contempor-neo",
-      "name": "Concerto: Trio de Trompete, Soprano e Piano – «Do Barroco ao Contemporâneo»",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-08T18:00:00",
-      "area": "Terceira Island",
-      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
-      "description": "O Centro Cultural e de Congressos de Angra do Heroísmo acolhe, no dia 8 de dezembro de 2026, terça-feira, às 18h00, o concerto «Do Barroco ao Contemporâneo», integrado na Temporada de Música Clássica 2026. A iniciativa reúne Alla Lanova, soprano, Paulo Borges, trompete, e Olga Lysa, piano, num programa que percorre diferentes períodos e linguagens musicais, proporcionando ao público um momento de apreciação e valorização da música clássica. Entrada livre.",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
       "image": ""
     },
     {
