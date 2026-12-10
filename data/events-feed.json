@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T19:07:56+00:00",
+  "generatedAt": "2026-12-10T21:01:51+00:00",
   "timezone": "UTC",
   "scope": "Terceira, Azores",
   "sourcesChecked": [
@@ -12,7 +12,7 @@
     {
       "url": "https://eventosterceira.pt/pt/special/",
       "ok": true,
-      "structuredEvents": 75
+      "structuredEvents": 82
     },
     {
       "url": "https://eventosterceira.pt/pt/",
@@ -234,6 +234,34 @@
       "area": "Terceira Island",
       "venue": "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro",
       "description": "Esta exposição do Documento do Mês, intitulada As folhas que guardam, decorre durante o mês de novembro e dezembro de 2026. Esta é uma viagem visual, artística e técnica sobre as folhas de guarda. Nesta mostra pode perceber o que são, para que servem, a sua importância, bem como, observar as suas inúmeras variações e decorações. As folhas que guardam têm uma função funcional, estrutural, e, muitas vezes, decorativa. Estas decorações não só enriquecem visualmente a obra, como também constituem…",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro",
+      "image": ""
+    },
+    {
+      "id": "bibliographic-exhibition-a-ilha-e-a-escrita",
+      "name": "Bibliographic Exhibition – A Ilha e a Escrita",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-11-06",
+      "area": "Terceira Island",
+      "venue": "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro",
+      "description": "📅 Date: November 6 to December 30, 2026 🕒 Time: According to the library’s opening hours 📍 Location: Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro The exhibition «A Ilha e a Escrita» celebrates the rich literary output of writers from archipelagic territories, with special emphasis on the creative worlds of the Açores, Madeira and Cabo Verde. Through a sensitive and multifaceted perspective, the exhibition reveals how island life — marked by isolation…",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro",
+      "image": ""
+    },
+    {
+      "id": "mostra-bibliogr-fica-a-ilha-e-a-escrita",
+      "name": "Mostra Bibliográfica – A Ilha e a Escrita",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-11-06",
+      "area": "Terceira Island",
+      "venue": "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro",
+      "description": "📅 Data: 6 de novembro a 30 de dezembro de 2026 🕒 Hora: Conforme o horário de funcionamento da biblioteca 📍 Local: Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro A mostra bibliográfica «A Ilha e a Escrita» celebra a rica produção literária de escritores de territórios arquipelágicos, com especial destaque para os universos criativos dos Açores, da Madeira e de Cabo Verde. Através de um olhar sensível e plural, a mostra revela como a condição insular — marcada pelo isolamento…",
       "source": "https://eventosterceira.pt/pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro",
@@ -520,62 +548,6 @@
       "image": ""
     },
     {
-      "id": "84-anivers-rio-do-instituto-hist-rico-da-ilha-terceira-e-entrega-do-pr-mio-de-m-",
-      "name": "84.º Aniversário do Instituto Histórico da Ilha Terceira e entrega do Prémio de Mérito IHIT 2026",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-09T20:00:00",
-      "area": "Praça Velha, Angra do Heroísmo, 9701-857",
-      "venue": "Paços do Concelho de Angra do Heroísmo",
-      "description": "O Salão Nobre dos Paços do Concelho acolhe, no dia 9 de dezembro de 2026, quarta-feira, às 20h00, a cerimónia comemorativa do 84.º aniversário do Instituto Histórico da Ilha Terceira, promovida pelo Município de Angra do Heroísmo e pelo Instituto Histórico da Ilha Terceira. A iniciativa assinala o percurso e o contributo desta instituição para o estudo, a preservação e a divulgação da história e do património cultural da ilha Terceira, integrando igualmente a entrega do Prémio de Mérito IHIT…",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Paços do Concelho de Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "84th-anniversary-of-instituto-hist-rico-da-ilha-terceira-and-presentation-of-the",
-      "name": "84th Anniversary of Instituto Histórico da Ilha Terceira and presentation of the IHIT 2026 Merit Award",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-09T20:00:00",
-      "area": "Praça Velha, Angra do Heroísmo, 9701-857",
-      "venue": "Paços do Concelho de Angra do Heroísmo",
-      "description": "Salão Nobre dos Paços do Concelho hosts, on December 9, 2026, Wednesday, at 8:00 p.m., the ceremony celebrating the 84th anniversary of Instituto Histórico da Ilha Terceira, promoted by Município de Angra do Heroísmo and Instituto Histórico da Ilha Terceira. The event marks the history and contribution of this institution to the study, preservation and promotion of the history and cultural heritage of Terceira Island, and also includes the presentation of the IHIT Merit Award…",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Paços do Concelho de Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "confer-ncias-na-boa-nova-o-encontro-presidencial-da-ilha-terceira",
-      "name": "Conferências na Boa Nova – O Encontro Presidencial da Ilha Terceira",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-09T20:00:00",
-      "area": "Terceira Island",
-      "venue": "Núcleo de História Militar Manuel Coelho Baptista de Lima",
-      "description": "📅 Data: 9 de dezembro de 2026 🕒 Hora: 20:00 📍 Local: Núcleo de História Militar Manuel Coelho Baptista de Lima No âmbito do ciclo Conferências na Boa Nova, o Museu de Angra do Heroísmo promove a projeção do documentário «O Encontro Presidencial da Ilha Terceira», realizado em 1971 por António Lopes Ribeiro, seguida da comunicação «A Cimeira Nixon-Pompidou e o Fim do Sistema de Bretton Woods», por Nuno Ornelas Martins. O documentário regista um importante episódio da história contemporânea dos…",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Núcleo de História Militar Manuel Coelho Baptista de Lima",
-      "image": ""
-    },
-    {
-      "id": "lectures-at-boa-nova-o-encontro-presidencial-da-ilha-terceira",
-      "name": "Lectures at Boa Nova – O Encontro Presidencial da Ilha Terceira",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-09T20:00:00",
-      "area": "Terceira Island",
-      "venue": "Núcleo de História Militar Manuel Coelho Baptista de Lima",
-      "description": "📅 Date: 9 December 2026 🕒 Time: 20:00 📍 Location: Núcleo de História Militar Manuel Coelho Baptista de Lima As part of the Lectures at Boa Nova series, Museu de Angra do Heroísmo presents a screening of the documentary «O Encontro Presidencial da Ilha Terceira», made in 1971 by António Lopes Ribeiro, followed by the talk «The Nixon-Pompidou Summit and the End of the Bretton Woods System», by Nuno Ornelas Martins. The documentary records an important episode in contemporary history of…",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Núcleo de História Militar Manuel Coelho Baptista de Lima",
-      "image": ""
-    },
-    {
       "id": "the-hunger-games-amanhecer-na-ceifa",
       "name": "The Hunger Games - Amanhecer na Ceifa",
       "category": "Events",
@@ -758,6 +730,20 @@
       "image": ""
     },
     {
+      "id": "ciclo-de-visitas-guiadas-igreja-de-nossa-senhora-da-guia-litanias-da-concei-o",
+      "name": "Ciclo de visitas guiadas à Igreja de Nossa Senhora da Guia - Litanias da Conceição",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-12T15:00:00",
+      "area": "Terceira Island",
+      "venue": "Igreja de Nossa Senhora da Guia",
+      "description": "Integrada no ciclo de visitas guiadas à Igreja de Nossa Senhora da Guia, esta nova sessão do MAH convida opúblico a descobrir as Litanias de Nossa Senhora da Conceição. Tomando como ponto de partida a pinturaproto-barroca, datada da segunda metade do século XVII e dos inícios do século XVIII, patente na capela doaltar lateral do lado do Evangelho da Igreja, Carlos Severino e Assunção Melo (MAH) propõem uma reflexão multidisciplinar sobre as dimensões teológica, artística e histórica destas…",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Igreja de Nossa Senhora da Guia",
+      "image": ""
+    },
+    {
       "id": "guided-tour-litanias-da-concei-o",
       "name": "Guided Tour – Litanias da Conceição",
       "category": "Events",
@@ -769,6 +755,20 @@
       "source": "https://eventosterceira.pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Igreja de Nossa Senhora da Guia – Museu de Angra do Heroísmo",
+      "image": ""
+    },
+    {
+      "id": "guided-tour-series-at-igreja-de-nossa-senhora-da-guia-litanias-da-concei-o",
+      "name": "Guided tour series at Igreja de Nossa Senhora da Guia - Litanias da Conceição",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-12T15:00:00",
+      "area": "Terceira Island",
+      "venue": "Igreja de Nossa Senhora da Guia",
+      "description": "Part of the series of guided tours at Igreja de Nossa Senhora da Guia, this new MAH session invites the public to discover the Litanies of Our Lady of the Conception. Taking as its starting point the proto-Baroque painting, dating from the second half of the 17th century and the beginning of the 18th century, on display in the chapel of the side altar on the Gospel side of the Church, Carlos Severino and Assunção Melo (MAH) propose a multidisciplinary reflection on the theological, artistic and historical dimensions of these…",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Igreja de Nossa Senhora da Guia",
       "image": ""
     },
     {
@@ -811,6 +811,34 @@
       "source": "https://eventosterceira.pt/pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Centro Interpretativo de Angra do Heroísmo",
+      "image": ""
+    },
+    {
+      "id": "documentary-o-tom-da-igualdade-azul-verde-basalto",
+      "name": "Documentary: O Tom da Igualdade – Azul Verde Basalto",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-12T18:00:00",
+      "area": "Terceira Island",
+      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "description": "Centro Cultural e de Congressos de Angra do Heroísmo hosts the screening of the documentary «O Tom da Igualdade – Azul Verde Basalto» on Saturday, December 12, 2026, at 18h00. The result of the creative process for the show «Azul Verde Basalto», developed as part of Projeto Aproxima-te, this production reveals the human dimension of an artistic experience of social inclusion. Through an intimate look at the show’s backstage, the creation of the scenes, the challenges and the…",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "image": ""
+    },
+    {
+      "id": "document-rio-o-tom-da-igualdade-azul-verde-basalto",
+      "name": "Documentário: O Tom da Igualdade – Azul Verde Basalto",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-12T18:00:00",
+      "area": "Terceira Island",
+      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "description": "O Centro Cultural e de Congressos de Angra do Heroísmo acolhe, no dia 12 de dezembro de 2026, sábado, às 18h00, a exibição do documentário «O Tom da Igualdade – Azul Verde Basalto». Resultado do processo de criação do espetáculo «Azul Verde Basalto», desenvolvido no âmbito do Projeto Aproxima-te, esta produção revela a dimensão humana de uma experiência artística de inclusão social. Através de um olhar intimista sobre os bastidores do espetáculo, a construção das cenas, os desafios e as…",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
       "image": ""
     },
     {
@@ -884,6 +912,34 @@
       "image": ""
     },
     {
+      "id": "encontro-mindfulness-termina-o-ano-em-consciencia",
+      "name": "Encontro Mindfulness: termina o ano em consciencia 🌿",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-13T09:30:00",
+      "area": "Concelho de Angra do Heroísmo, Angra do Heroísmo",
+      "venue": "Angra do Heroísmo",
+      "description": "Há momentos em que tudo o que precisamos é de abrandar, sentar em círculo, saborear um chá e escutar o que a nossa Alma nos quer dizer. ✨ É com muito carinho que te convido a viver uma experiência diferente: Um encontro mindfulness para fazer uma pausa no ritmo dos dias, reduzir o stress e olhar com presença para o ano que vivemos. Um momento para reconhecer o caminho percorrido, acolher as experiências que nos transformaram e escutar aquilo que dentro de nós pede atenção. Ao longo deste…",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Angra do Heroísmo",
+      "image": ""
+    },
+    {
+      "id": "mindfulness-gathering-end-the-year-consciously",
+      "name": "Mindfulness Gathering: end the year consciously 🌿",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-13T09:30:00",
+      "area": "Concelho de Angra do Heroísmo, Angra do Heroísmo",
+      "venue": "Angra do Heroísmo",
+      "description": "There are moments when all we need is to slow down, sit in a circle, savour a tea and listen to what our Soul wants to tell us. ✨ It is with great affection that I invite you to enjoy a different experience: A mindfulness gathering to take a break from the pace of everyday life, reduce stress and look back with presence on the year we have lived. A moment to acknowledge the path we have travelled, embrace the experiences that have transformed us and listen to what within us is asking for attention. Throughout this…",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Angra do Heroísmo",
+      "image": ""
+    },
+    {
       "id": "os-gatos-da-cidade-uma-cidade-para-todos",
       "name": "OS GATOS DA CIDADE... Uma Cidade para Todos!",
       "category": "Events",
@@ -937,6 +993,34 @@
       "source": "https://www.instagram.com/cineclubedailhaterceira/",
       "sourceLabel": "Eventos Terceira",
       "map": "Recreio dos Artistas",
+      "image": ""
+    },
+    {
+      "id": "concert-coro-tib-rio-franco-terra-ch",
+      "name": "Concert: Coro Tibério Franco - Terra Chã",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-13T19:00:00",
+      "area": "Concelho de Angra do Heroísmo, Angra do Heroísmo",
+      "venue": "Angra do Heroísmo",
+      "description": "Igreja da Sé hosts, on Sunday, 13 December 2026, at 7:00 p.m., the concert «Natal em Angra», by Coro Tibério Franco, from the parish of Terra Chã. Under the direction of maestro Ricardo Henriques, the group presents a musical moment dedicated to the Christmas season, with the participation of Andreia Colaço as soloist and Antonella Barletta on piano. An initiative that celebrates choral music and invites the community to experience the spirit of Christmas in one of Angra do…’s most iconic spaces",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Angra do Heroísmo",
+      "image": ""
+    },
+    {
+      "id": "concerto-coro-tib-rio-franco-terra-ch",
+      "name": "Concerto: Coro Tibério Franco - Terra Chã",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-13T19:00:00",
+      "area": "Concelho de Angra do Heroísmo, Angra do Heroísmo",
+      "venue": "Angra do Heroísmo",
+      "description": "A Igreja da Sé acolhe, no dia 13 de dezembro de 2026, domingo, às 19h00, o concerto «Natal em Angra», pelo Coro Tibério Franco, da freguesia da Terra Chã. Sob a direção do maestro Ricardo Henriques, o grupo apresenta um momento musical dedicado à quadra natalícia, contando com a participação de Andreia Colaço, como solista, e Antonella Barletta, ao piano. Uma iniciativa que celebra a música coral e convida a comunidade a viver o espírito do Natal num dos espaços mais emblemáticos de Angra do…",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Angra do Heroísmo",
       "image": ""
     },
     {
@@ -1150,6 +1234,34 @@
       "image": ""
     },
     {
+      "id": "sess-o-especial-de-natal-tafiti-e-os-seus-amigos",
+      "name": "Sessão Especial de Natal - Tafiti e os seus amigos",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-19T15:00:00",
+      "area": "Terceira Island",
+      "venue": "Recreio dos Artistas",
+      "description": "Na Sessão Especial de Natal, o Cineclube da Ilha Terceira convida as famílias e as crianças a celebrarem a quadra com uma história cheia de coração e aventura. Numa época que nos chama ao encontro, ao afeto e ao cuidado com quem nos rodeia, o filme acompanha a improvável amizade entre o cauteloso suricata Tafiti e o entusiasta porco-do-mato Bristles numa travessia pelo deserto. Pelo caminho, brilham valores essenciais desta quadra: a abertura ao outro para lá das diferenças, a entreajuda, os…",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Recreio dos Artistas",
+      "image": ""
+    },
+    {
+      "id": "special-christmas-screening-tafiti-e-os-seus-amigos",
+      "name": "Special Christmas Screening - Tafiti e os seus amigos",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-19T15:00:00",
+      "area": "Terceira Island",
+      "venue": "Recreio dos Artistas",
+      "description": "For the Special Christmas Screening, Cineclube da Ilha Terceira invites families and children to celebrate the festive season with a story full of heart and adventure. At a time that calls us to come together, show affection and care for those around us, the film follows the unlikely friendship between the cautious meerkat Tafiti and the enthusiastic bush pig Bristles on a journey across the desert. Along the way, the essential values of this season shine through: openness to others beyond our differences, helping one another, …",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Recreio dos Artistas",
+      "image": ""
+    },
+    {
       "id": "concert-orquestra-angrajazz",
       "name": "Concert | Orquestra Angrajazz",
       "category": "Events",
@@ -1290,6 +1402,34 @@
       "image": ""
     },
     {
+      "id": "espet-culo-sozinho-em-casa-em-concerto",
+      "name": "Espetáculo: Sozinho em Casa em Concerto",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-23T20:30:00",
+      "area": "Terceira Island",
+      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "description": "O Centro Cultural e de Congressos de Angra do Heroísmo acolhe, no dia 23 de dezembro de 2026, quarta-feira, às 20h30, o espetáculo «Sozinho em Casa em Concerto», pela Filarmónica Rainha Santa Isabel das Doze Ribeiras. Inspirado no célebre filme de Natal «Sozinho em Casa», este espetáculo propõe uma experiência musical que transporta o público para o universo de uma das histórias mais acarinhadas da época natalícia, revisitando a sua magia, o humor e o encanto através da música. Uma proposta…",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "image": ""
+    },
+    {
+      "id": "show-sozinho-em-casa-em-concerto",
+      "name": "Show: Sozinho em Casa em Concerto",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-23T20:30:00",
+      "area": "Terceira Island",
+      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "description": "Centro Cultural e de Congressos de Angra do Heroísmo hosts, on December 23, 2026, Wednesday, at 8:30 p.m., the show «Sozinho em Casa em Concerto», by Filarmónica Rainha Santa Isabel das Doze Ribeiras. Inspired by the celebrated Christmas film «Sozinho em Casa», this show offers a musical experience that transports the audience into the world of one of the most cherished stories of the Christmas season, revisiting its magic, humor and charm through music. A proposal…",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "image": ""
+    },
+    {
       "id": "hora-do-conto",
       "name": "Hora do Conto",
       "category": "Events",
@@ -1399,6 +1539,20 @@
       "source": "https://eventosterceira.pt/pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "C.C.C. Angra Do Heroísmo - Pequeno Auditório",
+      "image": ""
+    },
+    {
+      "id": "cinema-cavalo-selvagem-nove",
+      "name": "Cinema – Cavalo Selvagem Nove",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-26T21:00:00",
+      "area": "Terceira Island",
+      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "description": "📅 Data: 26 a 28 de dezembro de 2026 🕒 Hora: 21:00 📍 Local: Centro Cultural e de Congressos de Angra do Heroísmo Pouco antes do golpe chileno de 1973, os agentes da CIA Chris (John Malkovich) e Lee (Sam Rockwell) são enviados de Santiago para a Ilha de Páscoa, por indicação do seu chefe, MJ (Steve Buscemi). Entre as icónicas estátuas da ilha, os dois parceiros de longa data confrontam-se com um passado obscuro e conspirações do presente. Entretanto, o vínculo inesperado de Chris com duas…",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
       "image": ""
     },
     {
@@ -1721,6 +1875,34 @@
       "source": "https://eventosterceira.pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Teatro Angrense",
+      "image": ""
+    },
+    {
+      "id": "caminho-da-presen-a-a-journey-of-personal-transformation-a-before-and-after-in-y",
+      "name": "CAMINHO DA PRESENÇA - A journey of personal transformation. A before and after in your life.",
+      "category": "Events",
+      "period": "dated",
+      "date": "2027-01-26T19:30:00",
+      "area": "Concelho de Angra do Heroísmo, Angra do Heroísmo",
+      "venue": "Angra do Heroísmo",
+      "description": "CAMINHO DA PRESENÇA A journey of inner transformation. A before and after in your life. What if you stopped living on autopilot and truly started being present in your life? How often do you find yourself reacting in the same way, repeating the same patterns, putting your needs off until later? How often do you feel that, despite everything you do and all the responsibilities you fulfil, you continue to drift away from yourself, living with anxiety, feeling an emptiness…",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Angra do Heroísmo",
+      "image": ""
+    },
+    {
+      "id": "caminho-da-presen-a-um-percurso-de-transforma-o-pessoal-um-antes-e-um-depois-na-",
+      "name": "CAMINHO DA PRESENÇA - Um percurso de transformação pessoal. Um antes e um depois na tua vida.",
+      "category": "Events",
+      "period": "dated",
+      "date": "2027-01-26T19:30:00",
+      "area": "Concelho de Angra do Heroísmo, Angra do Heroísmo",
+      "venue": "Angra do Heroísmo",
+      "description": "CAMINHO DA PRESENÇA Um percurso de transformação interior. Um antes e um depois na tua vida. E se deixasses de viver em piloto automático e começasses verdadeiramente a estar presente na tua vida? Quantas vezes te encontras a reagir da mesma maneira, a repetir os mesmos padrões, a deixar as tuas necessidades para depois? Quantas vezes sentes que, apesar de tudo o que fazes e de todas as responsabilidades que cumpres, continuas a afastar-te de ti, a viver com ansiedade, a sentir um vazio…",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Angra do Heroísmo",
       "image": ""
     },
     {
