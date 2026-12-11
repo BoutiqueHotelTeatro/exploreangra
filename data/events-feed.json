@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T21:01:51+00:00",
+  "generatedAt": "2026-12-11T22:08:27+00:00",
   "timezone": "UTC",
   "scope": "Terceira, Azores",
   "sourcesChecked": [
@@ -12,7 +12,7 @@
     {
       "url": "https://eventosterceira.pt/pt/special/",
       "ok": true,
-      "structuredEvents": 82
+      "structuredEvents": 86
     },
     {
       "url": "https://eventosterceira.pt/pt/",
@@ -590,6 +590,34 @@
       "image": ""
     },
     {
+      "id": "workshop-festive-makeup",
+      "name": "Workshop | Festive Makeup",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-11T19:00:00",
+      "area": "Terceira Island",
+      "venue": "Junta de Freguesia do Porto Martins",
+      "description": "📅 December 11 🕒 7:00 p.m. 📍 Junta de Freguesia do Porto Martins Festive Makeup Workshop, led by Catarina Rocha Lima, dedicated to learning makeup techniques to celebrate the Christmas season. More information.",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Junta de Freguesia do Porto Martins",
+      "image": ""
+    },
+    {
+      "id": "workshop-maquilhagem-festiva",
+      "name": "Workshop | Maquilhagem Festiva",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-11T19:00:00",
+      "area": "Terceira Island",
+      "venue": "Junta de Freguesia do Porto Martins",
+      "description": "📅 11 de dezembro 🕒 19h00 📍 Junta de Freguesia do Porto Martins Workshop de Maquilhagem Festiva, orientado por Catarina Rocha Lima, dedicado à aprendizagem de técnicas de maquilhagem para celebrar a época natalícia. Mais informações.",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Junta de Freguesia do Porto Martins",
+      "image": ""
+    },
+    {
       "id": "cerim-nia-comemorativa-dos-50-anos-do-poder-local",
       "name": "Cerimónia comemorativa dos 50 anos do Poder Local",
       "category": "Events",
@@ -870,6 +898,20 @@
       "image": ""
     },
     {
+      "id": "red-one-miss-o-secreta",
+      "name": "Red One – Missão Secreta",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-12T21:00:00",
+      "area": "Terceira Island",
+      "venue": "Cine-Teatro da Sociedade Filarmónica União Sebastiense",
+      "description": "📅 12 de dezembro 🕒 21h00 📍 Cine-Teatro da Sociedade Filarmónica União Sebastiense Exibição do filme “Red One – Missão Secreta”, uma aventura de ação e comédia passada na época natalícia, em que, após o desaparecimento do Pai Natal, um agente de segurança e um famoso caçador de recompensas se unem numa missão inesperada para o encontrar e salvar o Natal. Mais informações.",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Cine-Teatro da Sociedade Filarmónica União Sebastiense",
+      "image": ""
+    },
+    {
       "id": "escama-de-peixe-2-smoked-falmon-felix-the-first-melo-rift",
       "name": "ESCAMA: de peixe 2# — Smoked Falmon, Felix the First, Melo Rift",
       "category": "Events",
@@ -965,6 +1007,20 @@
       "source": "https://www.instagram.com/p/DfzF2nDCLgy/",
       "sourceLabel": "Eventos Terceira",
       "map": "Auditório do Ramo Grande",
+      "image": ""
+    },
+    {
+      "id": "grinch",
+      "name": "Grinch",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-13T17:00:00",
+      "area": "Terceira Island",
+      "venue": "Cine-Teatro da Sociedade Filarmónica União Sebastiense",
+      "description": "📅 13 de dezembro 🕒 17h00 📍 Cine-Teatro da Sociedade Filarmónica União Sebastiense Exibição do filme “O Grinch”, uma divertida aventura de Natal que acompanha uma criatura rabugenta que planeia roubar o Natal da Vila dos Quem, mas acaba por descobrir o verdadeiro significado desta época festiva. Mais informações.",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Cine-Teatro da Sociedade Filarmónica União Sebastiense",
       "image": ""
     },
     {
@@ -1256,6 +1312,20 @@
       "area": "Terceira Island",
       "venue": "Recreio dos Artistas",
       "description": "For the Special Christmas Screening, Cineclube da Ilha Terceira invites families and children to celebrate the festive season with a story full of heart and adventure. At a time that calls us to come together, show affection and care for those around us, the film follows the unlikely friendship between the cautious meerkat Tafiti and the enthusiastic bush pig Bristles on a journey across the desert. Along the way, the essential values of this season shine through: openness to others beyond our differences, helping one another, …",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Recreio dos Artistas",
+      "image": ""
+    },
+    {
+      "id": "tafiti",
+      "name": "Tafiti",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-19T15:00:00",
+      "area": "Terceira Island",
+      "venue": "Recreio dos Artistas",
+      "description": "📅 December 19 🕒 3:00 p.m. 📍 Recreio dos Artistas Cineclube da Ilha Terceira’s special Christmas screening, featuring an animated film that follows the friendship between Tafiti, a meerkat, and Bristles, a bush pig, on an adventure through the desert. A screening for the whole family, dedicated to the values of friendship, solidarity, empathy and mutual support. Free admission for under-18s and their accompanying adults. More information.",
       "source": "https://eventosterceira.pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Recreio dos Artistas",
