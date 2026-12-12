@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T22:08:27+00:00",
+  "generatedAt": "2026-12-12T20:53:34+00:00",
   "timezone": "UTC",
   "scope": "Terceira, Azores",
   "sourcesChecked": [
@@ -12,7 +12,7 @@
     {
       "url": "https://eventosterceira.pt/pt/special/",
       "ok": true,
-      "structuredEvents": 86
+      "structuredEvents": 88
     },
     {
       "url": "https://eventosterceira.pt/pt/",
@@ -43,6 +43,20 @@
     }
   ],
   "events": [
+    {
+      "id": "aventuras-fant-sticas",
+      "name": "Aventuras Fantásticas",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-01-28T15:00:00",
+      "area": "Terceira Island",
+      "venue": "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro",
+      "description": "📅 Date: January 28 to December 30, 2026 (Wednesdays) 🕒 Time: 15:00–17:00 📍 Venue: Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro is running the activity «Aventuras Fantásticas», based on the collection of the same name by British authors Ian Livingstone and Steve Jackson, creators of the famous gamebooks, in which the reader is challenged to overcome successive obstacles, with progressively increasing levels of difficulty. The initiative…",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro",
+      "image": ""
+    },
     {
       "id": "marcos-da-autonomia-da-junta-administrativa-ao-i-governo-regional",
       "name": "Marcos da Autonomia: da Junta Administrativa ao I Governo Regional",
@@ -520,34 +534,6 @@
       "image": ""
     },
     {
-      "id": "experimenta-cer-mica-inicia-o",
-      "name": "EXPERIMENTA CERÂMICA - Iniciação",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-07T18:00:00",
-      "area": "Terceira Island",
-      "venue": "Casa do Sal",
-      "description": "A Oficina d'Angra Associação Cultural promove, de 7 a 11 de dezembro de 2026, a oficina \"EXPERIMENTA CERÂMICA - Iniciação\", uma proposta formativa destinada a todos os que desejam descobrir e experimentar os fundamentos da criação cerâmica. Orientada pelos ceramistas Renato Costa e Silva e Kerstin Thomas, esta formação convida os participantes a explorar, ao longo de cinco sessões, diferentes técnicas de conformação do barro, desde a modelagem manual às técnicas da lastra e do rolinho,…",
-      "source": "https://www.instagram.com/p/Df4-VJ4FurA/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Casa do Sal",
-      "image": ""
-    },
-    {
-      "id": "try-ceramics-introduction",
-      "name": "TRY CERAMICS - Introduction",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-07T18:00:00",
-      "area": "Terceira Island",
-      "venue": "Casa do Sal",
-      "description": "A Oficina d'Angra Associação Cultural is organizing, from December 7 to 11, 2026, the workshop \"TRY CERAMICS - Introduction\", a training opportunity for everyone who wants to discover and try the fundamentals of ceramic creation. Led by ceramic artists Renato Costa e Silva and Kerstin Thomas, this course invites participants to explore, over five sessions, different techniques for shaping clay, from hand-building to slab and coil techniques,…",
-      "source": "https://www.instagram.com/p/Df4-VJ4FurA/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Casa do Sal",
-      "image": ""
-    },
-    {
       "id": "the-hunger-games-amanhecer-na-ceifa",
       "name": "The Hunger Games - Amanhecer na Ceifa",
       "category": "Events",
@@ -559,62 +545,6 @@
       "source": "https://eventosterceira.pt/pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "celebration-50-years-of-the-first-local-elections",
-      "name": "Celebration: 50 Years of the First Local Elections",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-11T19:00:00",
-      "area": "Praça Velha, Angra do Heroísmo, 9701-857",
-      "venue": "Paços do Concelho de Angra do Heroísmo",
-      "description": "The Town Hall will host, on Friday, 11 December 2026, at 19:00, the celebration of 50 years of the first local elections, marked by the opening of an exhibition and a conference. The exhibition, on display in the Upper Atrium of the Town Hall, will be inaugurated by Carlos Enes. In the Main Hall, the conference will be moderated by Andreia Cardoso da Costa and will include the participation of Raquel Freitas, President of the Parish Council of São Pedro Fins, of the…",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Paços do Concelho de Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "comemora-o-50-anos-das-primeiras-elei-es-aut-rquicas",
-      "name": "Comemoração: 50 Anos das Primeiras Eleições Autárquicas",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-11T19:00:00",
-      "area": "Praça Velha, Angra do Heroísmo, 9701-857",
-      "venue": "Paços do Concelho de Angra do Heroísmo",
-      "description": "Os Paços do Concelho acolhem, no dia 11 de dezembro de 2026, sexta-feira, às 19h00, a comemoração dos 50 anos das primeiras eleições autárquicas, assinalada com a abertura de uma exposição e a realização de uma conferência. A exposição, patente no Átrio Superior dos Paços do Concelho, será inaugurada por Carlos Enes. No Salão Nobre, a conferência será moderada por Andreia Cardoso da Costa e contará com a participação de Raquel Freitas, Presidente da Junta de Freguesia de São Pedro Fins, do…",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Paços do Concelho de Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "workshop-festive-makeup",
-      "name": "Workshop | Festive Makeup",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-11T19:00:00",
-      "area": "Terceira Island",
-      "venue": "Junta de Freguesia do Porto Martins",
-      "description": "📅 December 11 🕒 7:00 p.m. 📍 Junta de Freguesia do Porto Martins Festive Makeup Workshop, led by Catarina Rocha Lima, dedicated to learning makeup techniques to celebrate the Christmas season. More information.",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Junta de Freguesia do Porto Martins",
-      "image": ""
-    },
-    {
-      "id": "workshop-maquilhagem-festiva",
-      "name": "Workshop | Maquilhagem Festiva",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-11T19:00:00",
-      "area": "Terceira Island",
-      "venue": "Junta de Freguesia do Porto Martins",
-      "description": "📅 11 de dezembro 🕒 19h00 📍 Junta de Freguesia do Porto Martins Workshop de Maquilhagem Festiva, orientado por Catarina Rocha Lima, dedicado à aprendizagem de técnicas de maquilhagem para celebrar a época natalícia. Mais informações.",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Junta de Freguesia do Porto Martins",
       "image": ""
     },
     {
@@ -839,6 +769,34 @@
       "source": "https://eventosterceira.pt/pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Centro Interpretativo de Angra do Heroísmo",
+      "image": ""
+    },
+    {
+      "id": "can-es-para-livrar",
+      "name": "Canções para livrar",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-12T16:00:00",
+      "area": "Praça Velha, Angra do Heroísmo",
+      "venue": "Praça Velha",
+      "description": "Sessão ao ar livre de «Canções para livrar», o projeto musical em que os técnicos da Biblioteca Luís da Silva Ribeiro João Félix e Ricardo Ávila percorreram as escolas da ilha com canções de José Barata Moura — autor de clássicos da infância como «Joana come a papa» e «Fungagá da bicharada» — e de textos de humor com mensagens humanistas. Depois da digressão pelas escolas, o projeto é apresentado publicamente a 12 de dezembro, às 16h00, na Praça Velha, conforme anunciado na agenda cultural regional.",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Praça Velha",
+      "image": ""
+    },
+    {
+      "id": "can-es-para-livrar-liberating-songs",
+      "name": "Canções para livrar (Liberating Songs)",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-12T16:00:00",
+      "area": "Praça Velha, Angra do Heroísmo",
+      "venue": "Praça Velha",
+      "description": "Open-air session of «Canções para livrar», the musical project in which Biblioteca Luís da Silva Ribeiro technicians João Félix and Ricardo Ávila toured island schools with songs by José Barata Moura — author of childhood classics such as \"Joana come a papa\" and \"Fungagá da bicharada\" — and with humorous texts carrying humanist messages. After the school tour, the project is presented publicly on 12 December at 16:00 in Praça Velha, as announced in the regional culture agenda.",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Praça Velha",
       "image": ""
     },
     {
@@ -1217,6 +1175,34 @@
       "source": "https://eventosterceira.pt/pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Clube de Golfe da Ilha Terceira",
+      "image": ""
+    },
+    {
+      "id": "christmas-stories-and-enchantments",
+      "name": "Christmas Stories and Enchantments",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-19T09:30:00",
+      "area": "Terceira Island",
+      "venue": "Sede da Associação Os Montanheiros",
+      "description": "📅 Date: 19 December 2026 🕒 Time: 09:30 📍 Location: Headquarters of Associação Os Montanheiros Associação Os Montanheiros is presenting «Christmas Stories and Enchantments», a morning of stories, imagination, creativity and surprises, dedicated to families. The activity includes a Christmas story with Sofia Goulart, co-author of the book «As Aves Terrestres dos Açores», offering an opportunity to learn about the local birdlife. This is followed by a workshop to make and paint Christmas ornaments inspired by the…",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Sede da Associação Os Montanheiros",
+      "image": ""
+    },
+    {
+      "id": "contos-e-encantos-de-natal",
+      "name": "Contos e Encantos de Natal",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-19T09:30:00",
+      "area": "Terceira Island",
+      "venue": "Sede da Associação Os Montanheiros",
+      "description": "📅 Data: 19 de dezembro de 2026 🕒 Hora: 09:30 📍 Local: Sede da Associação Os Montanheiros A Associação Os Montanheiros promove «Contos e Encantos de Natal», uma manhã de histórias, imaginação, criatividade e surpresas, dedicada às famílias. A atividade inclui um conto de Natal com Sofia Goulart, coautora do livro «As Aves Terrestres dos Açores», proporcionando um momento de aprendizagem sobre a avifauna local. Segue-se uma oficina de construção e pintura de ornamentos natalícios inspirados nas…",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Sede da Associação Os Montanheiros",
       "image": ""
     },
     {
@@ -1859,6 +1845,62 @@
       "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
       "description": "[REAGENDADO para 2 e 3 de janeiro de 2027] Angra Convida Carolina Deslandes – Voz & Guitarra O Centro Cultural e de Congressos de Angra do Heroísmo acolhe, nos dias 13 e 14 de novembro de 2026, sexta-feira e sábado, às 21h30, o espetáculo «Angra Convida Carolina Deslandes – Voz & Guitarra». Devido à elevada procura por parte do público, foi aberta uma sessão extra para o dia 13 de novembro. Em formato intimista, voz e guitarra, Carolina Deslandes apresenta algumas das canções mais marcantes da música portuguesa contemporânea,… Reagendado pela organização: os espetáculos de 13 e 14 de novembro de 2026 realizam-se a 2 e 3 de janeiro de 2027; bilhetes válidos; reembolsos até 20 de novembro de 2026 (fontes: https://www.instagram.com/p/DfjxqAPlph8/ e https://www.instagram.com/p/DfU8widllQy).",
       "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "image": ""
+    },
+    {
+      "id": "mob-dick-9th-mini-reading-marathon",
+      "name": "MOB DICK — 9th Mini Reading Marathon",
+      "category": "Events",
+      "period": "dated",
+      "date": "2027-01-07",
+      "area": "Angra do Heroísmo",
+      "venue": "Museu de Angra do Heroísmo",
+      "description": "The Museu de Angra do Heroísmo January programme, announced on the museum's December agenda poster: the ninth edition of the Minimaratona de Leitura reading marathon, themed «MOB DICK», on 7, 8 and 9 January 2027 at the museum. The poster prints no session times or registration terms.",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Museu de Angra do Heroísmo",
+      "image": ""
+    },
+    {
+      "id": "mob-dick-ix-minimaratona-de-leitura",
+      "name": "MOB DICK — IX Minimaratona de Leitura",
+      "category": "Events",
+      "period": "dated",
+      "date": "2027-01-07",
+      "area": "Angra do Heroísmo",
+      "venue": "Museu de Angra do Heroísmo",
+      "description": "O programa de janeiro do Museu de Angra do Heroísmo, anunciado no cartaz da agenda mensal de dezembro do museu: a 9.ª edição da Minimaratona de Leitura, com o tema «MOB DICK», nos dias 7, 8 e 9 de janeiro de 2027, no museu. O cartaz não publica horários nem condições de inscrição.",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Museu de Angra do Heroísmo",
+      "image": ""
+    },
+    {
+      "id": "sinfonietta-de-angra-do-hero-smo-concerto-de-ano-novo",
+      "name": "Sinfonietta de Angra do Heroísmo | Concerto de Ano Novo",
+      "category": "Events",
+      "period": "dated",
+      "date": "2027-01-09T21:30:00",
+      "area": "Terceira Island",
+      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "description": "📅 9 de janeiro 🕒 21h30 📍 Centro Cultural e de Congressos de Angra do Heroísmo A Sinfonietta de Angra do Heroísmo apresenta o seu Concerto de Ano Novo, sob a direção do Maestro Antero Ávila, com a participação especial do trompista Telmo Rocha como solista convidado. O programa inclui obras de Mozart, Rossini e Strauss. Bilhetes à venda nos locais habituais. Mais informações.",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "image": ""
+    },
+    {
+      "id": "sinfonietta-de-angra-do-hero-smo-new-year-s-concert",
+      "name": "Sinfonietta de Angra do Heroísmo | New Year’s Concert",
+      "category": "Events",
+      "period": "dated",
+      "date": "2027-01-09T21:30:00",
+      "area": "Terceira Island",
+      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "description": "📅 January 9 🕒 9:30 p.m. 📍 Centro Cultural e de Congressos de Angra do Heroísmo Sinfonietta de Angra do Heroísmo presents its New Year’s Concert, conducted by Conductor Antero Ávila, with special participation by horn player Telmo Rocha as guest soloist. The programme includes works by Mozart, Rossini and Strauss. Tickets on sale at the usual outlets. More information.",
+      "source": "https://eventosterceira.pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
       "image": ""
