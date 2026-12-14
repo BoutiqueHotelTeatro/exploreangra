@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T20:04:43+00:00",
+  "generatedAt": "2026-12-14T22:58:06+00:00",
   "timezone": "UTC",
   "scope": "Terceira, Azores",
   "sourcesChecked": [
@@ -12,7 +12,7 @@
     {
       "url": "https://eventosterceira.pt/pt/special/",
       "ok": true,
-      "structuredEvents": 76
+      "structuredEvents": 70
     },
     {
       "url": "https://eventosterceira.pt/pt/",
@@ -573,132 +573,6 @@
       "source": "https://www.instagram.com/p/DgVDbRsFc7l/",
       "sourceLabel": "Eventos Terceira",
       "map": "Casa do Sal",
-      "image": ""
-    },
-    {
-      "id": "encontro-mindfulness-termina-o-ano-em-consciencia",
-      "name": "Encontro Mindfulness: termina o ano em consciencia 🌿",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-13T09:30:00",
-      "area": "Concelho de Angra do Heroísmo, Angra do Heroísmo",
-      "venue": "Angra do Heroísmo",
-      "description": "Há momentos em que tudo o que precisamos é de abrandar, sentar em círculo, saborear um chá e escutar o que a nossa Alma nos quer dizer. ✨ É com muito carinho que te convido a viver uma experiência diferente: Um encontro mindfulness para fazer uma pausa no ritmo dos dias, reduzir o stress e olhar com presença para o ano que vivemos. Um momento para reconhecer o caminho percorrido, acolher as experiências que nos transformaram e escutar aquilo que dentro de nós pede atenção. Ao longo deste…",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "mindfulness-gathering-end-the-year-consciously",
-      "name": "Mindfulness Gathering: end the year consciously 🌿",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-13T09:30:00",
-      "area": "Concelho de Angra do Heroísmo, Angra do Heroísmo",
-      "venue": "Angra do Heroísmo",
-      "description": "There are moments when all we need is to slow down, sit in a circle, savour a tea and listen to what our Soul wants to tell us. ✨ It is with great affection that I invite you to enjoy a different experience: A mindfulness gathering to take a break from the pace of everyday life, reduce stress and look back with presence on the year we have lived. A moment to acknowledge the path we have travelled, embrace the experiences that have transformed us and listen to what within us is asking for attention. Throughout this…",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "os-gatos-da-cidade-uma-cidade-para-todos",
-      "name": "OS GATOS DA CIDADE... Uma Cidade para Todos!",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-13T16:30:00",
-      "area": "Angra do Heroísmo",
-      "venue": "Teatro Angrense",
-      "description": "The city wakes in the half-light and, in the shadows, all the feline communities are hiding. First we meet the Velvet Cats, the aristocracy who occupy the noble, clean and safe centre. Then the Alley Cats, mischievous, cunning and unpredictable. Next, the Rooftop Cats, free and united, for whom no one dances alone. On the fringes, almost invisible, are the Little Kittens and their Little Brothers, the city’s tenderness and fragility.",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Teatro Angrense",
-      "image": ""
-    },
-    {
-      "id": "batukes-um-dia-de-natal",
-      "name": "BATUKES – UM DIA DE NATAL",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-13T17:00:00",
-      "area": "Terceira Island",
-      "venue": "Auditório do Ramo Grande",
-      "description": "Um dia de Natal onde a imaginação ganha ritmo, os objetos da casa transformam-se em instrumentos e a música e o teatro se juntam num espetáculo cheio de criatividade, humor e surpresas! Espetáculo familiar com entrada gratuita. É obrigatório levantar o bilhete nas bilheteiras da AJAIT.",
-      "source": "https://www.instagram.com/p/DfzF2nDCLgy/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Auditório do Ramo Grande",
-      "image": ""
-    },
-    {
-      "id": "grinch",
-      "name": "Grinch",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-13T17:00:00",
-      "area": "Terceira Island",
-      "venue": "Cine-Teatro da Sociedade Filarmónica União Sebastiense",
-      "description": "📅 13 de dezembro 🕒 17h00 📍 Cine-Teatro da Sociedade Filarmónica União Sebastiense Exibição do filme “O Grinch”, uma divertida aventura de Natal que acompanha uma criatura rabugenta que planeia roubar o Natal da Vila dos Quem, mas acaba por descobrir o verdadeiro significado desta época festiva. Mais informações.",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Cine-Teatro da Sociedade Filarmónica União Sebastiense",
-      "image": ""
-    },
-    {
-      "id": "o-cinema-da-minha-vida-nouvelle-vague",
-      "name": "O Cinema da Minha Vida: Nouvelle Vague",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-13T18:00:00",
-      "area": "Angra do Heroísmo",
-      "venue": "Recreio dos Artistas",
-      "description": "Exibição de «Nouvelle Vague», de Richard Linklater. Entrada livre para menores de 18 anos; sócios 1,50 €; não sócios 3 €.",
-      "source": "https://www.instagram.com/cineclubedailhaterceira/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Recreio dos Artistas",
-      "image": ""
-    },
-    {
-      "id": "the-cinema-of-my-life-nouvelle-vague",
-      "name": "The Cinema of My Life: Nouvelle Vague",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-13T18:00:00",
-      "area": "Angra do Heroísmo",
-      "venue": "Recreio dos Artistas",
-      "description": "Screening of Nouvelle Vague, directed by Richard Linklater. Free for attendees under 18; members €1.50; non-members €3.",
-      "source": "https://www.instagram.com/cineclubedailhaterceira/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Recreio dos Artistas",
-      "image": ""
-    },
-    {
-      "id": "concert-coro-tib-rio-franco-terra-ch",
-      "name": "Concert: Coro Tibério Franco - Terra Chã",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-13T19:00:00",
-      "area": "Concelho de Angra do Heroísmo, Angra do Heroísmo",
-      "venue": "Angra do Heroísmo",
-      "description": "Igreja da Sé hosts, on Sunday, 13 December 2026, at 7:00 p.m., the concert «Natal em Angra», by Coro Tibério Franco, from the parish of Terra Chã. Under the direction of maestro Ricardo Henriques, the group presents a musical moment dedicated to the Christmas season, with the participation of Andreia Colaço as soloist and Antonella Barletta on piano. An initiative that celebrates choral music and invites the community to experience the spirit of Christmas in one of Angra do…’s most iconic spaces",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "concerto-coro-tib-rio-franco-terra-ch",
-      "name": "Concerto: Coro Tibério Franco - Terra Chã",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-13T19:00:00",
-      "area": "Concelho de Angra do Heroísmo, Angra do Heroísmo",
-      "venue": "Angra do Heroísmo",
-      "description": "A Igreja da Sé acolhe, no dia 13 de dezembro de 2026, domingo, às 19h00, o concerto «Natal em Angra», pelo Coro Tibério Franco, da freguesia da Terra Chã. Sob a direção do maestro Ricardo Henriques, o grupo apresenta um momento musical dedicado à quadra natalícia, contando com a participação de Andreia Colaço, como solista, e Antonella Barletta, ao piano. Uma iniciativa que celebra a música coral e convida a comunidade a viver o espírito do Natal num dos espaços mais emblemáticos de Angra do…",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Angra do Heroísmo",
       "image": ""
     },
     {
