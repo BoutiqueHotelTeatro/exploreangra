@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T22:58:06+00:00",
+  "generatedAt": "2026-12-16T01:23:06+00:00",
   "timezone": "UTC",
   "scope": "Terceira, Azores",
   "sourcesChecked": [
@@ -12,7 +12,7 @@
     {
       "url": "https://eventosterceira.pt/pt/special/",
       "ok": true,
-      "structuredEvents": 70
+      "structuredEvents": 71
     },
     {
       "url": "https://eventosterceira.pt/pt/",
@@ -520,34 +520,6 @@
       "image": ""
     },
     {
-      "id": "o-25-de-abril-do-poder-local",
-      "name": "O 25 de Abril do Poder Local",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-02",
-      "area": "Terceira Island",
-      "venue": "Átrio Superior do Edifício dos Paços do Concelho",
-      "description": "📅 2 a 15 de dezembro 📍 Átrio Superior do Edifício dos Paços do Concelho Exposição “O 25 de Abril do Poder Local”, de Carlos Enes, integrada nas comemorações dos 50 anos das primeiras eleições autárquicas, realizadas a 12 de dezembro de 1976. Entrada livre. Mais informações.",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Átrio Superior do Edifício dos Paços do Concelho",
-      "image": ""
-    },
-    {
-      "id": "the-hunger-games-amanhecer-na-ceifa",
-      "name": "The Hunger Games - Amanhecer na Ceifa",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-10T21:00:00",
-      "area": "Terceira Island",
-      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
-      "description": "Ao amanhecer do quinquagésimo dia dos Jogos da Fome, o medo apodera-se dos distritos de Panem. Este ano, em homenagem ao Segundo Quarter Quell, o dobro dos tributos será retirado das suas casas. De regresso ao Distrito 12, Haymitch Abernathy tenta não pensar muito nas suas hipóteses. Tudo o que quer é passar o dia junto da rapariga que ama. Quando o seu nome é chamado, sente que todos os seus sonhos foram destruídos. Arrancado à família e ao seu amor, é transportado para a Capital com os outros…",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
-      "image": ""
-    },
-    {
       "id": "exhibition-products-of-a-possible-world",
       "name": "Exhibition Products of a Possible World",
       "category": "Events",
@@ -576,34 +548,6 @@
       "image": ""
     },
     {
-      "id": "apresenta-o-de-livro-do-aria-conventual-da-ilha-terceira",
-      "name": "Apresentação de livro: Doçaria Conventual da Ilha Terceira",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-14T20:00:00",
-      "area": "Praça Velha, Angra do Heroísmo, 9701-857",
-      "venue": "Paços do Concelho de Angra do Heroísmo",
-      "description": "Os Paços do Concelho acolhem, no dia 14 de dezembro de 2026, segunda-feira, às 20h00, a apresentação do livro «Doçaria Conventual da Ilha Terceira», de Helena Juliano. Uma publicação dedicada à doçaria conventual da ilha, que será apresentada ao público numa ocasião de encontro em torno dos sabores e das tradições doceiras da Terceira. Entrada livre.",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Paços do Concelho de Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "book-presentation-do-aria-conventual-da-ilha-terceira",
-      "name": "Book presentation: Doçaria Conventual da Ilha Terceira",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-14T20:00:00",
-      "area": "Praça Velha, Angra do Heroísmo, 9701-857",
-      "venue": "Paços do Concelho de Angra do Heroísmo",
-      "description": "The Town Hall will host, on Monday, December 14, 2026, at 8:00 p.m., the presentation of the book «Doçaria Conventual da Ilha Terceira», by Helena Juliano. A publication dedicated to the convent confectionery of the island, which will be presented to the public at a gathering centered around the flavors and confectionery traditions of Terceira. Free admission.",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Paços do Concelho de Angra do Heroísmo",
-      "image": ""
-    },
-    {
       "id": "santa-cruz-night-runners",
       "name": "Santa Cruz Night Runners",
       "category": "Events",
@@ -627,6 +571,34 @@
       "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
       "description": "O Centro Cultural e de Congressos de Angra do Heroísmo exibe, de 17 a 21 de dezembro de 2026, às 21h00, o filme «Os Novos Sogros do Pior». Ben Stiller e Robert De Niro regressam para protagonizar um novo capítulo da famosa saga de comédia «Um Sogro do Pior», desta vez acompanhados por Ariana Grande. Uma nova aventura que promete muitas gargalhadas e situações inesperadas. Trailer https://www.youtube.com/watch?v=YpaWFI2xuN8 Género, dimensão, duração e idade mínima Filme do género comédia, com…",
       "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "image": ""
+    },
+    {
+      "id": "1-mostra-de-teatro-juvenil-ativamente",
+      "name": "1.ª Mostra de Teatro Juvenil \"Ativamente\"",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-18",
+      "area": "Terceira Island",
+      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "description": "O Centro Cultural e de Congressos de Angra do Heroísmo acolhe, nos dias 18 e 19 de dezembro de 2026, sexta-feira e sábado, a 1.ª Mostra de Teatro Juvenil Ativamente. Promovida pela Cães do Mar, no âmbito do projeto Ativamente, esta iniciativa reúne jovens da Terceira, de Santa Maria, da Graciosa, do Pico e do Faial, num encontro dedicado ao teatro de intervenção social, à criatividade e à reflexão. Ao longo de dois dias, os diferentes grupos apresentam interpretações de duas peças de curta…",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "image": ""
+    },
+    {
+      "id": "1st-youth-theatre-showcase-ativamente",
+      "name": "1st Youth Theatre Showcase \"Ativamente\"",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-18",
+      "area": "Terceira Island",
+      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "description": "The Centro Cultural e de Congressos de Angra do Heroísmo hosts, on 18 and 19 December 2026, Friday and Saturday, the 1st Youth Theatre Showcase Ativamente. Promoted by Cães do Mar, as part of the Ativamente project, this initiative brings together young people from Terceira, Santa Maria, Graciosa, Pico and Faial for a gathering dedicated to socially engaged theatre, creativity and reflection. Over two days, the different groups present interpretations of two short plays…",
+      "source": "https://eventosterceira.pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
       "image": ""
@@ -1472,6 +1444,34 @@
       "image": ""
     },
     {
+      "id": "corrida-dos-reis-2027",
+      "name": "Corrida dos Reis 2027",
+      "category": "Events",
+      "period": "dated",
+      "date": "2027-01-10T10:00:00",
+      "area": "Concelho de Angra do Heroísmo, Angra do Heroísmo",
+      "venue": "Angra do Heroísmo",
+      "description": "O Largo de São Bento acolhe, no dia 10 de janeiro de 2027, domingo, às 10h00, a Corrida dos Reis 2027. Uma iniciativa desportiva que convida à prática de atividade física e à participação numa manhã de convívio, promovendo o desporto e um estilo de vida ativo. Inscrições via: fpacompeticoes.pt",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Angra do Heroísmo",
+      "image": ""
+    },
+    {
+      "id": "kings-race-2027",
+      "name": "Kings Race 2027",
+      "category": "Events",
+      "period": "dated",
+      "date": "2027-01-10T10:00:00",
+      "area": "Concelho de Angra do Heroísmo, Angra do Heroísmo",
+      "venue": "Angra do Heroísmo",
+      "description": "Largo de São Bento hosts, on Sunday, January 10, 2027, at 10:00 a.m., the Kings Race 2027. A sporting initiative that invites people to take part in physical activity and enjoy a morning together, promoting sport and an active lifestyle. Registrations via: fpacompeticoes.pt",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Angra do Heroísmo",
+      "image": ""
+    },
+    {
       "id": "concerto-de-ano-novo",
       "name": "Concerto de Ano Novo",
       "category": "Events",
@@ -1498,6 +1498,34 @@
       "sourceLabel": "Eventos Terceira",
       "map": "Auditório do Ramo Grande",
       "image": ""
+    },
+    {
+      "id": "vejo-sempre-mar-em-roda",
+      "name": "Vejo sempre mar em roda",
+      "category": "Events",
+      "period": "dated",
+      "date": "2027-01-15T19:00:00",
+      "area": "São Bartolomeu de Regatos",
+      "venue": "Quinta do Espírito Santo",
+      "description": "ATENÇÃO! A apresentação na Quinta do Espírito Santo está sujeita a reserva. «Vejo sempre mar em roda» nasce do encontro entre a poesia de Francisco Coelho Maduro Dias e a criação musical de Joana Moreira e Miguel Maduro-Dias, numa obra contínua que cruza música, literatura e teatro. A narrativa cénica parte de um gesto de transmissão familiar: seguindo a sugestão e o desafio da sua mulher, um pai dá a conhecer à filha de ambos um poema escrito pelo bisavô da menina. Musicado pelos seus pais, o poema é cantado, explicado e explorado através de uma narrativa que lhe dá uma nova vida e forma artística. Com apenas o pai em palco, entre brincadeiras, afectos e descobertas, o espectador é convidado a testemunhar um momento de intimidade familiar, no qual a criação artística se torna um meio de preservar, reinventar e transmitir um património. No contexto das comemorações dos cinquenta anos da ",
+      "source": "https://www.instagram.com/p/Dg-K8ufI-ES/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Quinta do Espírito Santo",
+      "image": "https://github.com/TerceiraEvents/EventosTerceira.pt/releases/download/event-images/vejo-sempre-mar-em-roda-20270115-95a88861.jpg"
+    },
+    {
+      "id": "vejo-sempre-mar-em-roda",
+      "name": "Vejo sempre mar em roda",
+      "category": "Events",
+      "period": "dated",
+      "date": "2027-01-16T15:00:00",
+      "area": "Angra do Heroísmo",
+      "venue": "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro",
+      "description": "«Vejo sempre mar em roda» nasce do encontro entre a poesia de Francisco Coelho Maduro Dias e a criação musical de Joana Moreira e Miguel Maduro-Dias, numa obra contínua que cruza música, literatura e teatro. A narrativa cénica parte de um gesto de transmissão familiar: seguindo a sugestão e o desafio da sua mulher, um pai dá a conhecer à filha de ambos um poema escrito pelo bisavô da menina. Musicado pelos seus pais, o poema é cantado, explicado e explorado através de uma narrativa que lhe dá uma nova vida e forma artística. Com apenas o pai em palco, entre brincadeiras, afectos e descobertas, o espectador é convidado a testemunhar um momento de intimidade familiar, no qual a criação artística se torna um meio de preservar, reinventar e transmitir um património. No contexto das comemorações dos cinquenta anos da Autonomia dos Açores, o espectáculo reflecte sobre a identidade e a insulari",
+      "source": "https://www.instagram.com/p/Dg-K8ufI-ES/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro",
+      "image": "https://github.com/TerceiraEvents/EventosTerceira.pt/releases/download/event-images/vejo-sempre-mar-em-roda-20270116-95a88861.jpg"
     },
     {
       "id": "concertos-nicos-2027-ana-moura-com-jo-o-barros",
