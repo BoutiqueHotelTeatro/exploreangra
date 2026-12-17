@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:07:49+00:00",
+  "generatedAt": "2026-12-17T11:47:30+00:00",
   "timezone": "UTC",
   "scope": "Terceira, Azores",
   "sourcesChecked": [
@@ -12,7 +12,7 @@
     {
       "url": "https://eventosterceira.pt/pt/special/",
       "ok": true,
-      "structuredEvents": 131
+      "structuredEvents": 130
     },
     {
       "url": "https://eventosterceira.pt/pt/",
@@ -573,48 +573,6 @@
       "source": "https://www.instagram.com/p/DgVDbRsFc7l/",
       "sourceLabel": "Eventos Terceira",
       "map": "Casa do Sal",
-      "image": ""
-    },
-    {
-      "id": "poesia-com-cobertor",
-      "name": "Poesia com Cobertor",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-16T18:15:00",
-      "area": "Angra do Heroísmo",
-      "venue": "Lar Doce Livro",
-      "description": "Madalena Ávila, Ana Santos e Vera Leal leem poesia ao fim da tarde na livraria.",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Lar Doce Livro",
-      "image": ""
-    },
-    {
-      "id": "poetry-under-a-blanket",
-      "name": "Poetry under a blanket",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-16T18:15:00",
-      "area": "Angra do Heroísmo",
-      "venue": "Lar Doce Livro",
-      "description": "Madalena Ávila, Ana Santos and Vera Leal share poems at the bookshop.",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Lar Doce Livro",
-      "image": ""
-    },
-    {
-      "id": "santa-cruz-night-runners",
-      "name": "Santa Cruz Night Runners",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-16T20:00:00",
-      "area": "Terceira Island",
-      "venue": "Junta de Freguesia de Santa Cruz",
-      "description": "📅 16 de dezembro 🕒 20h00 📍 Junta de Freguesia de Santa Cruz A iniciativa Santa Cruz Night Runners regressa com três modalidades: caminhada de 5 km, corrida de 7,5 km e corrida de 10 km. É obrigatório o uso de adereços refletores ou lanterna. Mais informações.",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Junta de Freguesia de Santa Cruz",
       "image": ""
     },
     {
@@ -3541,6 +3499,34 @@
       "source": "https://eventosterceira.pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Auditório do Ramo Grande",
+      "image": ""
+    },
+    {
+      "id": "museu-fora-de-portas-17th-century-jug",
+      "name": "Museu Fora de Portas – 17th-Century Jug",
+      "category": "Events",
+      "period": "dated",
+      "date": "2027-11-23",
+      "area": "Terceira Island",
+      "venue": "Aerogare Civil das Lajes",
+      "description": "📅 Date: From November 23, 2026 to January 2027 📍 Location: Aerogare Civil das Lajes As part of the Museu Fora de Portas initiative, Museu de Angra do Heroísmo presents an earthenware jug, glazed black and recovered from the seabed in Baía das Águas. The piece bears witness to the harsh living conditions aboard the ships that crossed the Atlantic in the 17th century. Intended for transporting wine, it has features adapted to sailing, such as its flattened sides and the holes in the…",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Aerogare Civil das Lajes",
+      "image": ""
+    },
+    {
+      "id": "museu-fora-de-portas-jarra-do-s-culo-xvii",
+      "name": "Museu Fora de Portas – Jarra do Século XVII",
+      "category": "Events",
+      "period": "dated",
+      "date": "2027-11-23",
+      "area": "Terceira Island",
+      "venue": "Aerogare Civil das Lajes",
+      "description": "📅 Data: De 23 de novembro de 2026 a janeiro de 2027 📍 Local: Aerogare Civil das Lajes No âmbito da iniciativa Museu Fora de Portas, o Museu de Angra do Heroísmo apresenta uma jarra de barro, vidrada a preto e recuperada do fundo do mar, na Baía das Águas. A peça constitui um testemunho das duras condições de vida a bordo dos navios que cruzavam o Atlântico no século XVII. Destinada ao transporte de vinho, apresenta características adaptadas à navegação, como as faces achatadas e os orifícios na…",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Aerogare Civil das Lajes",
       "image": ""
     }
   ]
