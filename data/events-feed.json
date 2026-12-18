@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:47:30+00:00",
+  "generatedAt": "2026-12-18T11:28:21+00:00",
   "timezone": "UTC",
   "scope": "Terceira, Azores",
   "sourcesChecked": [
@@ -12,7 +12,7 @@
     {
       "url": "https://eventosterceira.pt/pt/special/",
       "ok": true,
-      "structuredEvents": 130
+      "structuredEvents": 127
     },
     {
       "url": "https://eventosterceira.pt/pt/",
@@ -573,90 +573,6 @@
       "source": "https://www.instagram.com/p/DgVDbRsFc7l/",
       "sourceLabel": "Eventos Terceira",
       "map": "Casa do Sal",
-      "image": ""
-    },
-    {
-      "id": "children-s-christmas-parade",
-      "name": "Children’s Christmas parade",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-17T10:00:00",
-      "area": "Alto das Covas, Angra do Heroísmo",
-      "venue": "Alto das Covas",
-      "description": "The children’s parade sets out from Alto das Covas and makes its way to Praça Velha.",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Alto das Covas",
-      "image": ""
-    },
-    {
-      "id": "desfile-infantil-de-natal",
-      "name": "Desfile Infantil de Natal",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-17T10:00:00",
-      "area": "Alto das Covas, Angra do Heroísmo",
-      "venue": "Alto das Covas",
-      "description": "O desfile das crianças percorre o centro de Angra desde o Alto das Covas até à Praça Velha.",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Alto das Covas",
-      "image": ""
-    },
-    {
-      "id": "book-launch-n-o-f-cil-deixar-de-ser-outono",
-      "name": "Book launch — Não É Fácil Deixar de Ser Outono",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-17T15:30:00",
-      "area": "Angra do Heroísmo",
-      "venue": "Lar Doce Livro",
-      "description": "Joel Neto and Marta Cruz introduce José Júlio Rocha’s book.",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Lar Doce Livro",
-      "image": ""
-    },
-    {
-      "id": "lan-amento-de-n-o-f-cil-deixar-de-ser-outono",
-      "name": "Lançamento de Não É Fácil Deixar de Ser Outono",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-17T15:30:00",
-      "area": "Angra do Heroísmo",
-      "venue": "Lar Doce Livro",
-      "description": "Joel Neto e Marta Cruz apresentam o livro de José Júlio Rocha.",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Lar Doce Livro",
-      "image": ""
-    },
-    {
-      "id": "a-hug-for-peace-documentary",
-      "name": "A Hug for Peace — Documentary",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-17T19:00:00",
-      "area": "Estrada Gaspar Corte-Real, Angra do Heroísmo",
-      "venue": "Casa do Sal / Oficina d'Angra",
-      "description": "A screening of the documentary about September’s 80 km relay for peace around Terceira, told through the people who passed the baton.",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Casa do Sal / Oficina d'Angra",
-      "image": ""
-    },
-    {
-      "id": "um-abra-o-pela-paz-document-rio",
-      "name": "Um Abraço pela Paz — documentário",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-17T19:00:00",
-      "area": "Estrada Gaspar Corte-Real, Angra do Heroísmo",
-      "venue": "Casa do Sal / Oficina d'Angra",
-      "description": "O filme acompanha a estafeta de setembro em que grupos da Terceira passaram um testemunho de mão em mão ao longo de cerca de 80 km.",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Casa do Sal / Oficina d'Angra",
       "image": ""
     },
     {
