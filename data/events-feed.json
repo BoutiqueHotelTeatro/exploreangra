@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T13:15:42+00:00",
+  "generatedAt": "2026-12-22T12:49:54+00:00",
   "timezone": "UTC",
   "scope": "Terceira, Azores",
   "sourcesChecked": [
@@ -12,7 +12,7 @@
     {
       "url": "https://eventosterceira.pt/pt/special/",
       "ok": true,
-      "structuredEvents": 84
+      "structuredEvents": 81
     },
     {
       "url": "https://eventosterceira.pt/pt/",
@@ -352,34 +352,6 @@
       "image": ""
     },
     {
-      "id": "exhibition-by-s-vila-on-view-until-21-december",
-      "name": "Exhibition by Sá-Vila (on view until 21 December)",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-11-26",
-      "area": "Terceira Island",
-      "venue": "Lar Doce Livro, Rua de São João, Angra do Heroísmo",
-      "description": "Opening of an exhibition by Sá-Vila at Lar Doce Livro on 26 November, on view through 21 December 2026. Free admission (per programme). OCR note [?]: exhibition title and opening time (15:15 or 18:15) uncertain.",
-      "source": "https://www.instagram.com/livraria_lardocelivro/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Lar Doce Livro, Rua de São João, Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "exposi-o-de-s-vila-patente-at-21-de-dezembro",
-      "name": "Exposição de Sá-Vila (patente até 21 de dezembro)",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-11-26",
-      "area": "Terceira Island",
-      "venue": "Lar Doce Livro, Rua de São João, Angra do Heroísmo",
-      "description": "Inauguração de exposição de Sá-Vila na Lar Doce Livro a 26 de novembro, patente até 21 de dezembro de 2026. Entrada livre (segundo o programa). Nota OCR [?]: título da obra e hora de inauguração (15h15 ou 18h15) incertos.",
-      "source": "https://www.instagram.com/livraria_lardocelivro/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Lar Doce Livro, Rua de São João, Angra do Heroísmo",
-      "image": ""
-    },
-    {
       "id": "exhibition-olhares-sobre-o-monte-brasil",
       "name": "Exhibition | Olhares sobre o Monte Brasil",
       "category": "Events",
@@ -576,20 +548,6 @@
       "image": ""
     },
     {
-      "id": "cinema-os-novos-sogros-do-pior",
-      "name": "Cinema: Os Novos Sogros do Pior",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-17T21:00:00",
-      "area": "Terceira Island",
-      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
-      "description": "O Centro Cultural e de Congressos de Angra do Heroísmo exibe, de 17 a 21 de dezembro de 2026, às 21h00, o filme «Os Novos Sogros do Pior». Ben Stiller e Robert De Niro regressam para protagonizar um novo capítulo da famosa saga de comédia «Um Sogro do Pior», desta vez acompanhados por Ariana Grande. Uma nova aventura que promete muitas gargalhadas e situações inesperadas. Trailer https://www.youtube.com/watch?v=YpaWFI2xuN8 Género, dimensão, duração e idade mínima Filme do género comédia, com…",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
-      "image": ""
-    },
-    {
       "id": "exhibition-as-miranas-de-natal-magia-e-encanto",
       "name": "Exhibition: As Miranas de Natal – Magia e Encanto",
       "category": "Events",
@@ -646,62 +604,6 @@
       "image": ""
     },
     {
-      "id": "tolkien-talk-fan-gathering",
-      "name": "Tolkien Talk — Fan gathering",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-21T15:00:00",
-      "area": "Angra do Heroísmo",
-      "venue": "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro",
-      "description": "Join fellow readers in Sala Abracadabra from 15:00 to 17:00 to discuss J. R. R. Tolkien’s life, books and characters. Everyone is welcome.",
-      "source": "https://www.instagram.com/p/Dg7WYhOiXc3/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro",
-      "image": ""
-    },
-    {
-      "id": "tolkien-talk-encontro-de-f-s",
-      "name": "Tolkien Talk — encontro de fãs",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-21T15:00:00",
-      "area": "Angra do Heroísmo",
-      "venue": "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro",
-      "description": "Encontro na Sala Abracadabra, das 15h00 às 17h00, para conversar sobre a vida, os livros e as personagens de J. R. R. Tolkien. Aberto aos fãs e ao público em geral.",
-      "source": "https://www.instagram.com/p/Dg7WYhOiXc3/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro",
-      "image": ""
-    },
-    {
-      "id": "practise-english-with-daniel-burg",
-      "name": "Practise English with Daniel Burg",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-21T17:00:00",
-      "area": "Angra do Heroísmo",
-      "venue": "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro",
-      "description": "Adults can practise basic English in the children’s and young people’s area from 17:00 to 18:00. Register with the library.",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro",
-      "image": ""
-    },
-    {
-      "id": "praticar-ingl-s-com-daniel-burg",
-      "name": "Praticar inglês com Daniel Burg",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-21T17:00:00",
-      "area": "Angra do Heroísmo",
-      "venue": "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro",
-      "description": "Sessão de inglês básico para adultos no Espaço Infantojuvenil, das 17h00 às 18h00. Inscrições na biblioteca.",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro",
-      "image": ""
-    },
-    {
       "id": "a-playlist-de-r-ben-couto-rock-crist-o-e-o-natal",
       "name": "A Playlist de Rúben Couto — Rock cristão e o Natal",
       "category": "Events",
@@ -755,6 +657,34 @@
       "source": "https://eventosterceira.pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Lar Doce Livro",
+      "image": ""
+    },
+    {
+      "id": "um-abra-o-pela-paz-documentary",
+      "name": "Um Abraço Pela Paz - Documentary",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-23T19:00:00",
+      "area": "Terceira Island",
+      "venue": "Casa do Sal",
+      "description": "Not All Christmases Are the Same! And thank goodness! The last Wednesgays of the year dresses up for Christmas for an evening of conversation, humour, queer culture and lots of fun! Let’s put our knowledge to the test, discover curious facts, celebrate unlikely icons and make some difficult choices. All with a good dose of irreverence, laughter and Christmas spirit (our way!). In between, there’s a shared dinner and space for every way of experiencing—or not experiencing—this time of year. For dinner, all you need to…",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Casa do Sal",
+      "image": ""
+    },
+    {
+      "id": "um-abra-o-pela-paz-document-rio",
+      "name": "Um Abraço Pela Paz - Documentário",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-23T19:00:00",
+      "area": "Terceira Island",
+      "venue": "Casa do Sal",
+      "description": "Nem Todos os Natais São Iguais! E ainda bem! O último Wednesgays do ano veste-se de Natal para uma noite de conversa, humor, cultura queer e muita diversão! Vamos pôr à prova os conhecimentos, descobrir curiosidades, celebrar ícones improváveis e fazer algumas escolhas difíceis. Tudo com uma boa dose de irreverência, gargalhadas e espírito natalício (do nosso jeito!). Pelo meio, há jantar partilhado e espaço para todas as formas de viver, ou não viver, esta época do ano. Para o jantar, basta…",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Casa do Sal",
       "image": ""
     },
     {
