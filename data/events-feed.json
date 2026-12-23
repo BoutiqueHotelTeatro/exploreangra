@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:49:54+00:00",
+  "generatedAt": "2026-12-23T12:29:12+00:00",
   "timezone": "UTC",
   "scope": "Terceira, Azores",
   "sourcesChecked": [
@@ -12,7 +12,7 @@
     {
       "url": "https://eventosterceira.pt/pt/special/",
       "ok": true,
-      "structuredEvents": 81
+      "structuredEvents": 79
     },
     {
       "url": "https://eventosterceira.pt/pt/",
@@ -573,62 +573,6 @@
       "source": "https://eventosterceira.pt/pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Paços do Concelho de Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "oficina-de-impress-o-com-pedro-evangelho",
-      "name": "Oficina de impressão com Pedro Evangelho",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-21T10:00:00",
-      "area": "Praia da Vitória",
-      "venue": "Academia da Juventude e das Artes da Ilha Terceira (AJAIT)",
-      "description": "Oficina gratuita nos dias 21 e 22 de dezembro, das 10h00 às 12h00. Inscrição prévia obrigatória e vagas limitadas. A agenda municipal indica maiores de 12 anos. Para participantes de 12 anos, confirme a idade mínima na inscrição.",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Academia da Juventude e das Artes da Ilha Terceira (AJAIT)",
-      "image": ""
-    },
-    {
-      "id": "printmaking-workshop-with-pedro-evangelho",
-      "name": "Printmaking workshop with Pedro Evangelho",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-21T10:00:00",
-      "area": "Praia da Vitória",
-      "venue": "Academia da Juventude e das Artes da Ilha Terceira (AJAIT)",
-      "description": "Free printmaking workshop from 10:00 to 12:00 on both 21 and 22 December. Places are limited and registration is required. The municipal listing says over 12. Check eligibility for 12-year-olds when booking.",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Academia da Juventude e das Artes da Ilha Terceira (AJAIT)",
-      "image": ""
-    },
-    {
-      "id": "a-playlist-de-r-ben-couto-rock-crist-o-e-o-natal",
-      "name": "A Playlist de Rúben Couto — Rock cristão e o Natal",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-22T18:30:00",
-      "area": "Angra do Heroísmo",
-      "venue": "Lar Doce Livro",
-      "description": "Rúben Couto escolhe temas de rock cristão para uma sessão dedicada ao Natal.",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Lar Doce Livro",
-      "image": ""
-    },
-    {
-      "id": "r-ben-couto-s-playlist-christmas-and-christian-rock",
-      "name": "Rúben Couto’s playlist — Christmas and Christian rock",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-22T18:30:00",
-      "area": "Angra do Heroísmo",
-      "venue": "Lar Doce Livro",
-      "description": "Rúben Couto shares a Christmas selection of Christian rock.",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Lar Doce Livro",
       "image": ""
     },
     {
