@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:29:12+00:00",
+  "generatedAt": "2026-12-24T12:38:00+00:00",
   "timezone": "UTC",
   "scope": "Terceira, Azores",
   "sourcesChecked": [
@@ -12,7 +12,7 @@
     {
       "url": "https://eventosterceira.pt/pt/special/",
       "ok": true,
-      "structuredEvents": 79
+      "structuredEvents": 77
     },
     {
       "url": "https://eventosterceira.pt/pt/",
@@ -576,90 +576,6 @@
       "image": ""
     },
     {
-      "id": "apresenta-o-de-o-caminho-primitivo",
-      "name": "Apresentação de O Caminho Primitivo",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-23T18:15:00",
-      "area": "Angra do Heroísmo",
-      "venue": "Lar Doce Livro",
-      "description": "José Júlio Rocha apresenta O Caminho Primitivo, de Tomaz Dentinho.",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Lar Doce Livro",
-      "image": ""
-    },
-    {
-      "id": "book-presentation-o-caminho-primitivo",
-      "name": "Book presentation — O Caminho Primitivo",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-23T18:15:00",
-      "area": "Angra do Heroísmo",
-      "venue": "Lar Doce Livro",
-      "description": "José Júlio Rocha introduces O Caminho Primitivo by Tomaz Dentinho.",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Lar Doce Livro",
-      "image": ""
-    },
-    {
-      "id": "um-abra-o-pela-paz-documentary",
-      "name": "Um Abraço Pela Paz - Documentary",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-23T19:00:00",
-      "area": "Terceira Island",
-      "venue": "Casa do Sal",
-      "description": "Not All Christmases Are the Same! And thank goodness! The last Wednesgays of the year dresses up for Christmas for an evening of conversation, humour, queer culture and lots of fun! Let’s put our knowledge to the test, discover curious facts, celebrate unlikely icons and make some difficult choices. All with a good dose of irreverence, laughter and Christmas spirit (our way!). In between, there’s a shared dinner and space for every way of experiencing—or not experiencing—this time of year. For dinner, all you need to…",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Casa do Sal",
-      "image": ""
-    },
-    {
-      "id": "um-abra-o-pela-paz-document-rio",
-      "name": "Um Abraço Pela Paz - Documentário",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-23T19:00:00",
-      "area": "Terceira Island",
-      "venue": "Casa do Sal",
-      "description": "Nem Todos os Natais São Iguais! E ainda bem! O último Wednesgays do ano veste-se de Natal para uma noite de conversa, humor, cultura queer e muita diversão! Vamos pôr à prova os conhecimentos, descobrir curiosidades, celebrar ícones improváveis e fazer algumas escolhas difíceis. Tudo com uma boa dose de irreverência, gargalhadas e espírito natalício (do nosso jeito!). Pelo meio, há jantar partilhado e espaço para todas as formas de viver, ou não viver, esta época do ano. Para o jantar, basta…",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Casa do Sal",
-      "image": ""
-    },
-    {
-      "id": "espet-culo-sozinho-em-casa-em-concerto",
-      "name": "Espetáculo: Sozinho em Casa em Concerto",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-23T20:30:00",
-      "area": "Terceira Island",
-      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
-      "description": "O Centro Cultural e de Congressos de Angra do Heroísmo acolhe, no dia 23 de dezembro de 2026, quarta-feira, às 20h30, o espetáculo «Sozinho em Casa em Concerto», pela Filarmónica Rainha Santa Isabel das Doze Ribeiras. Inspirado no célebre filme de Natal «Sozinho em Casa», este espetáculo propõe uma experiência musical que transporta o público para o universo de uma das histórias mais acarinhadas da época natalícia, revisitando a sua magia, o humor e o encanto através da música. Uma proposta…",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "show-sozinho-em-casa-em-concerto",
-      "name": "Show: Sozinho em Casa em Concerto",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-23T20:30:00",
-      "area": "Terceira Island",
-      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
-      "description": "Centro Cultural e de Congressos de Angra do Heroísmo hosts, on December 23, 2026, Wednesday, at 8:30 p.m., the show «Sozinho em Casa em Concerto», by Filarmónica Rainha Santa Isabel das Doze Ribeiras. Inspired by the celebrated Christmas film «Sozinho em Casa», this show offers a musical experience that transports the audience into the world of one of the most cherished stories of the Christmas season, revisiting its magic, humor and charm through music. A proposal…",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
-      "image": ""
-    },
-    {
       "id": "christmas-eve-dinner-at-azores-book-hotel",
       "name": "Christmas Eve dinner at Azores Book Hotel",
       "category": "Events",
@@ -865,6 +781,34 @@
       "venue": "Praça Velha",
       "description": "Free storytelling for children and families with Ana Couto and Paulo Freitas, in the published municipal October–December programme.",
       "source": "https://www.instagram.com/angradoheroismo/p/DeSVk0_x9Cg/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Praça Velha",
+      "image": ""
+    },
+    {
+      "id": "a-walk-for-a-cause",
+      "name": "A Walk for a Cause",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-26T14:00:00",
+      "area": "Terceira Island",
+      "venue": "Praça Velha",
+      "description": "📅 December 26 🕒 2:00 p.m. 📍 Praça Velha The Centro de Recolha Oficial de Animais de Companhia da Ilha Terceira is organizing a walk with its dogs through the streets of the city to Relvão, with the aim of raising awareness about animal protection, combating abandonment and encouraging responsible adoption. An opportunity to meet the animals waiting for a family and support this cause. More information.",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Praça Velha",
+      "image": ""
+    },
+    {
+      "id": "passeio-por-uma-causa",
+      "name": "Passeio por uma Causa",
+      "category": "Events",
+      "period": "dated",
+      "date": "2026-12-26T14:00:00",
+      "area": "Terceira Island",
+      "venue": "Praça Velha",
+      "description": "📅 26 de dezembro 🕒 14h00 📍 Praça Velha O Centro de Recolha Oficial de Animais de Companhia da Ilha Terceira promove um passeio com os seus cães, pelas ruas da cidade até ao Relvão, com o objetivo de sensibilizar para a proteção animal, combater o abandono e incentivar a adoção responsável. Uma oportunidade para conhecer os animais que aguardam uma família e apoiar esta causa. Mais informações.",
+      "source": "https://eventosterceira.pt/pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Praça Velha",
       "image": ""
