@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:38:00+00:00",
+  "generatedAt": "2026-12-25T12:24:04+00:00",
   "timezone": "UTC",
   "scope": "Terceira, Azores",
   "sourcesChecked": [
@@ -12,7 +12,7 @@
     {
       "url": "https://eventosterceira.pt/pt/special/",
       "ok": true,
-      "structuredEvents": 77
+      "structuredEvents": 79
     },
     {
       "url": "https://eventosterceira.pt/pt/",
@@ -573,118 +573,6 @@
       "source": "https://eventosterceira.pt/pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Paços do Concelho de Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "christmas-eve-dinner-at-azores-book-hotel",
-      "name": "Christmas Eve dinner at Azores Book Hotel",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-24",
-      "area": "Angra do Heroísmo",
-      "venue": "Azores Book Hotel",
-      "description": "The five-course dinner costs €45 per person. An optional package with dinner and an overnight stay in a double room costs €90 per person. Message the hotel to book and confirm the start time.",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Azores Book Hotel",
-      "image": ""
-    },
-    {
-      "id": "jantar-de-consoada-no-azores-book-hotel",
-      "name": "Jantar de Consoada no Azores Book Hotel",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-24",
-      "area": "Angra do Heroísmo",
-      "venue": "Azores Book Hotel",
-      "description": "O jantar de cinco momentos custa 45 € por pessoa. A opção com jantar e estadia em quarto duplo custa 90 € por pessoa. Envie uma mensagem ao hotel para reservar e confirmar a hora.",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Azores Book Hotel",
-      "image": ""
-    },
-    {
-      "id": "anima-o-de-rua-fanfarra-139-do-porto-judeu",
-      "name": "Animação de rua — Fanfarra 139 do Porto Judeu",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-24T10:00:00",
-      "area": "Centro histórico de Angra do Heroísmo",
-      "venue": "Ruas de Angra do Heroísmo",
-      "description": "Animação de Natal nas ruas de Angra com Fanfarra 139 do Porto Judeu, das 10h00 às 12h00.",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Ruas de Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "bouncy-castles-at-the-christmas-village",
-      "name": "Bouncy castles at the Christmas village",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-24T10:00:00",
-      "area": "Praça Velha, Angra do Heroísmo",
-      "venue": "Praça Velha",
-      "description": "Children can play on the inflatables in Praça Velha from 10:00 to 13:00.",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Praça Velha",
-      "image": ""
-    },
-    {
-      "id": "insufl-veis-na-aldeia-de-natal",
-      "name": "Insufláveis na Aldeia de Natal",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-24T10:00:00",
-      "area": "Praça Velha, Angra do Heroísmo",
-      "venue": "Praça Velha",
-      "description": "As crianças podem brincar nos insufláveis da Praça Velha das 10h00 às 13h00.",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Praça Velha",
-      "image": ""
-    },
-    {
-      "id": "street-performance-fanfarra-139-do-porto-judeu",
-      "name": "Street performance — Fanfarra 139 do Porto Judeu",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-24T10:00:00",
-      "area": "Centro histórico de Angra do Heroísmo",
-      "venue": "Ruas de Angra do Heroísmo",
-      "description": "Look for Fanfarra 139 do Porto Judeu in Angra’s streets from 10:00 to 12:00 as part of the Christmas programme.",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Ruas de Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "christmas-eve-mass-at-angra-cathedral",
-      "name": "Christmas Eve Mass at Angra Cathedral",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-24T23:00:00",
-      "area": "Sé Catedral, Rua da Sé, Angra do Heroísmo",
-      "venue": "Sé Catedral de Angra",
-      "description": "Angra Cathedral holds its traditional Christmas Eve Mass at 23:00.",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Sé Catedral de Angra",
-      "image": ""
-    },
-    {
-      "id": "missa-do-galo-na-s-de-angra",
-      "name": "Missa do Galo na Sé de Angra",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-24T23:00:00",
-      "area": "Sé Catedral, Rua da Sé, Angra do Heroísmo",
-      "venue": "Sé Catedral de Angra",
-      "description": "A Missa do Galo na Sé começa às 23h00 da véspera de Natal.",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Sé Catedral de Angra",
       "image": ""
     },
     {
@@ -1570,6 +1458,20 @@
       "image": ""
     },
     {
+      "id": "cinema-eu-sou-rocky",
+      "name": "Cinema: Eu Sou Rocky",
+      "category": "Events",
+      "period": "dated",
+      "date": "2027-01-07T21:00:00",
+      "area": "Terceira Island",
+      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "description": "Um ator em dificuldades, com parte do rosto paralisada e dificuldades na fala, escreve um argumento que desperta o interesse de um grande estúdio de cinema. Recusa, porém, vendê-lo sem assegurar o papel principal. Determinado a concretizar o seu projeto, abdica de uma proposta financeira irrecusável e decide produzir o filme com recursos limitados, assumindo o protagonismo. Nasce assim «Rocky», um dos maiores sucessos cinematográficos de 1976, distinguido com dez nomeações para os Óscares e…",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "image": ""
+    },
+    {
       "id": "manuel-costa-j-nior-reading-marathon-concert",
       "name": "Manuel Costa Júnior — Reading marathon concert",
       "category": "Events",
@@ -1623,6 +1525,20 @@
       "source": "https://eventosterceira.pt/pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Igreja Paroquial do Imaculado Coração de Maria",
+      "image": ""
+    },
+    {
+      "id": "cinema-angry-birds-3-vp",
+      "name": "Cinema: Angry Birds 3 (VP)",
+      "category": "Events",
+      "period": "dated",
+      "date": "2027-01-09T15:00:00",
+      "area": "Terceira Island",
+      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "description": "Red e Silver, agora pais de três filhos, precisam de encontrar o equilíbrio entre a vida familiar e uma nova missão de proporções mundiais. Quando uma nova vilã ameaça provocar o aquecimento global, os protagonistas terão de unir esforços para enfrentar esta ameaça e salvar o mundo da extinção. Uma nova aventura repleta de comédia, ação e diversão para toda a família. Em exibição: 9 e 10 de janeiro de 2027, às 15h00 e às 18h00, no Centro Cultural e de Congressos de Angra do Heroísmo. Trailer…",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
       "image": ""
     },
     {
@@ -1766,6 +1682,20 @@
       "image": ""
     },
     {
+      "id": "cinema-vingadores-doomsday",
+      "name": "Cinema: Vingadores — Doomsday",
+      "category": "Events",
+      "period": "dated",
+      "date": "2027-01-14T21:00:00",
+      "area": "Terceira Island",
+      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "description": "Os universos colidem e a Saga do Multiverso inicia o seu capítulo final em «Vingadores — Doomsday», da Marvel Studios. Os adorados heróis de três universos distintos entram numa rota de colisão mortal e enfrentam, por fim, uma ameaça existencial diferente de tudo o que já encontraram. Este filme épico estabelece as bases para o futuro do Universo Cinematográfico Marvel. Em exibição: de 14 a 18 de janeiro de 2027, às 21h00, no Centro Cultural e de Congressos de Angra do Heroísmo. Trailer…",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "image": ""
+    },
+    {
       "id": "vejo-sempre-mar-em-roda",
       "name": "Vejo sempre mar em roda",
       "category": "Events",
@@ -1850,6 +1780,20 @@
       "image": ""
     },
     {
+      "id": "cinema-duna-parte-tr-s",
+      "name": "Cinema: Duna — Parte Três",
+      "category": "Events",
+      "period": "dated",
+      "date": "2027-01-21T21:00:00",
+      "area": "Terceira Island",
+      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "description": "Decorreram quase duas décadas após Paul Atreides ter tomado o controlo do Império. Impiedoso, Paul enfrenta as consequências do seu reinado e vê regressar antigos aliados, enquanto ameaças e traições espreitam a cada sombra. Assombrado por visões do colapso imperial e pelo reaparecimento do grande amor da sua vida, Paul é arrastado para uma conspiração com Chani no centro do mistério. Ao mesmo tempo, a rebelião alastra e os seus inimigos aproximam-se. Paul vê-se obrigado a enfrentar o custo do…",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "image": ""
+    },
+    {
       "id": "carnaval-s-nior-2027-no-teatro-angrense",
       "name": "Carnaval Sénior 2027 no Teatro Angrense",
       "category": "Events",
@@ -1906,6 +1850,20 @@
       "image": ""
     },
     {
+      "id": "cinema-jumanji-mundo-aberto",
+      "name": "Cinema: Jumanji — Mundo Aberto",
+      "category": "Events",
+      "period": "dated",
+      "date": "2027-01-28T21:00:00",
+      "area": "Terceira Island",
+      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "description": "Dwayne Johnson, Jack Black, Kevin Hart and Karen Gillan are back on the big screen in the hilarious final chapter of the trilogy that conquered the world. This time, the rules have changed: after escaping the game's dangerous jungles, danger jumps out of the console and Jumanji comes to life in the real world, spreading chaos wherever it goes. An adventure packed with action, comedy and adrenaline to bring the whole family together at the cinema. Showing: 28 to 30 January 2027, at 21:00, at Centro Cultural e de…",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "image": ""
+    },
+    {
       "id": "azores-gamefest-2027",
       "name": "Azores GameFest 2027",
       "category": "Events",
@@ -1942,6 +1900,20 @@
       "area": "Terceira Island",
       "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
       "description": "O Centro Cultural e de Congressos de Angra do Heroísmo acolhe, no dia 30 de janeiro de 2027, sábado, às 21h30, o concerto «Rita Guerra – Voz & Piano». Num formato intimista, a cantora apresenta-se acompanhada ao piano, proporcionando ao público uma oportunidade de apreciar a sua voz e interpretação, num espetáculo que percorre uma carreira com mais de 30 anos dedicada à música. Nascida em Lisboa, Rita Guerra revelou desde cedo uma forte paixão pela música, tendo estudado piano antes de iniciar…",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "image": ""
+    },
+    {
+      "id": "cinema-tudo-pelo-prazer",
+      "name": "Cinema: Tudo Pelo Prazer",
+      "category": "Events",
+      "period": "dated",
+      "date": "2027-01-31T21:00:00",
+      "area": "Terceira Island",
+      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
+      "description": "Após vinte anos de casamento e de todos os desafios que a vida em comum comporta, Fanny confessa ao marido, Thomas, que nunca teve um orgasmo. Inicialmente surpreendido, Thomas decide não desistir e mergulha no desconhecido mundo do prazer feminino. Entre sessões de terapia, workshops de grupo e experiências inesperadas, o casal embarca numa aventura que os leva a conceber o brinquedo sexual perfeito, pensado para a mulher. O que começa como um projeto caseiro transforma-se numa viagem…",
       "source": "https://eventosterceira.pt/pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
