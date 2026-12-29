@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:35:19+00:00",
+  "generatedAt": "2026-12-29T13:44:02+00:00",
   "timezone": "UTC",
   "scope": "Terceira, Azores",
   "sourcesChecked": [
@@ -716,34 +716,6 @@
       "image": ""
     },
     {
-      "id": "cavalo-selvagem-nove",
-      "name": "Cavalo Selvagem Nove",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-26T21:00:00",
-      "area": "Canada Nova, Santa Luzia, Angra do Heroísmo",
-      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
-      "description": "John Malkovich e Sam Rockwell interpretam dois agentes enviados à Ilha de Páscoa em 1973. Sessões no Pequeno Auditório às 21h00 nos dias 26, 27 e 28 de dezembro.",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "wild-horse-nine",
-      "name": "Wild Horse Nine",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-26T21:00:00",
-      "area": "Canada Nova, Santa Luzia, Angra do Heroísmo",
-      "venue": "Centro Cultural e de Congressos de Angra do Heroísmo",
-      "description": "John Malkovich and Sam Rockwell play two agents sent to Easter Island in 1973. Screenings at 21:00 on 26, 27 and 28 December in the small auditorium.",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Centro Cultural e de Congressos de Angra do Heroísmo",
-      "image": ""
-    },
-    {
       "id": "curiosity-cabinet-brass-horn",
       "name": "Curiosity Cabinet — Brass Horn",
       "category": "Events",
@@ -769,34 +741,6 @@
       "source": "https://eventosterceira.pt/pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Museu de Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "practise-english-with-daniel-burg",
-      "name": "Practise English with Daniel Burg",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-28T17:00:00",
-      "area": "Angra do Heroísmo",
-      "venue": "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro",
-      "description": "Adults can practise basic English in the children’s and young people’s area from 17:00 to 18:00. Register with the library.",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro",
-      "image": ""
-    },
-    {
-      "id": "praticar-ingl-s-com-daniel-burg",
-      "name": "Praticar inglês com Daniel Burg",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-12-28T17:00:00",
-      "area": "Angra do Heroísmo",
-      "venue": "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro",
-      "description": "Sessão de inglês básico para adultos no Espaço Infantojuvenil, das 17h00 às 18h00. Inscrições na biblioteca.",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro",
       "image": ""
     },
     {
@@ -1441,6 +1385,62 @@
       "source": "https://eventosterceira.pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Igreja de Nossa Senhora da Guia",
+      "image": ""
+    },
+    {
+      "id": "cemah-new-year-s-concert",
+      "name": "CEMAH New Year's Concert",
+      "category": "Events",
+      "period": "dated",
+      "date": "2027-01-10T18:00:00",
+      "area": "Terceira Island",
+      "venue": "Igreja da Misericórdia, Angra do Heroísmo",
+      "description": "📅 January 10, 2027 🕕 18:00 📍 Igreja da Misericórdia, Angra do Heroísmo CEMAH invites you to celebrate the arrival of 2027 with its traditional New Year's Concert, which will take place at Igreja da Misericórdia, in Angra do Heroísmo. A special moment of music and celebration to welcome the new year! More information",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Igreja da Misericórdia, Angra do Heroísmo",
+      "image": ""
+    },
+    {
+      "id": "concerto-de-ano-novo-da-cemah",
+      "name": "Concerto de Ano Novo da CEMAH",
+      "category": "Events",
+      "period": "dated",
+      "date": "2027-01-10T18:00:00",
+      "area": "Terceira Island",
+      "venue": "Igreja da Misericórdia, Angra do Heroísmo",
+      "description": "📅 10 de janeiro de 2027 🕕 18h00 📍 Igreja da Misericórdia, Angra do Heroísmo A CEMAH convida-o a celebrar a chegada de 2027 com o seu tradicional Concerto de Ano Novo, que terá lugar na Igreja da Misericórdia, em Angra do Heroísmo. Um momento especial de música e celebração para dar as boas-vindas ao novo ano! Mais informações",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Igreja da Misericórdia, Angra do Heroísmo",
+      "image": ""
+    },
+    {
+      "id": "o-cinema-da-minha-vida-1-temporada-2027",
+      "name": "O CINEMA DA MINHA VIDA 1.ª temporada 2027",
+      "category": "Events",
+      "period": "dated",
+      "date": "2027-01-10T18:00:00",
+      "area": "Terceira Island",
+      "venue": "Recreio dos Artistas",
+      "description": "«O Cinema da Minha Vida» — 1.ª temporada de 2027 O Cine-Clube da Ilha Terceira apresenta a primeira temporada de 2027 de «O Cinema da Minha Vida», ciclo regular de cinema de autor que reúne filmes de diferentes países, géneros e olhares. Uma programação para descobrir, rever e conversar, pensada para todos os que gostam de cinema — sócios e público em geral.",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Recreio dos Artistas",
+      "image": ""
+    },
+    {
+      "id": "o-cinema-da-minha-vida-1st-season-2027",
+      "name": "O CINEMA DA MINHA VIDA 1st season 2027",
+      "category": "Events",
+      "period": "dated",
+      "date": "2027-01-10T18:00:00",
+      "area": "Terceira Island",
+      "venue": "Recreio dos Artistas",
+      "description": "«O Cinema da Minha Vida» — 1st season of 2027 Cine-Clube da Ilha Terceira presents the first season of 2027 of «O Cinema da Minha Vida», a regular art-house cinema series bringing together films from different countries, genres and perspectives. A programme to discover, revisit and discuss, designed for everyone who enjoys cinema — members and the general public.",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Recreio dos Artistas",
       "image": ""
     },
     {
