@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:44:02+00:00",
+  "generatedAt": "2026-12-30T12:58:10+00:00",
   "timezone": "UTC",
   "scope": "Terceira, Azores",
   "sourcesChecked": [
@@ -12,7 +12,7 @@
     {
       "url": "https://eventosterceira.pt/pt/special/",
       "ok": true,
-      "structuredEvents": 97
+      "structuredEvents": 98
     },
     {
       "url": "https://eventosterceira.pt/pt/",
@@ -1693,6 +1693,34 @@
       "source": "https://eventosterceira.pt/pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Paços do Concelho de Angra do Heroísmo",
+      "image": ""
+    },
+    {
+      "id": "apresenta-o-do-plano-municipal-de-atividades-s-nior-2027",
+      "name": "Apresentação do Plano Municipal de Atividades Sénior 2027",
+      "category": "Events",
+      "period": "dated",
+      "date": "2027-01-20T10:00:00",
+      "area": "Terceira Island",
+      "venue": "Centro Interpretativo de Angra do Heroísmo",
+      "description": "O Centro Interpretativo de Angra do Heroísmo acolhe, no dia 20 de janeiro de 2027, quarta-feira, às 10h00, a apresentação do Plano Municipal de Atividades Sénior 2027. Esta iniciativa dá a conhecer o programa municipal de atividades previsto para 2027, destinado a dinamizar o envelhecimento ativo, promover o bem-estar e incentivar a adoção de estilos de vida saudáveis junto da população sénior. Entrada livre.",
+      "source": "https://eventosterceira.pt/pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Centro Interpretativo de Angra do Heroísmo",
+      "image": ""
+    },
+    {
+      "id": "presentation-of-the-2027-municipal-senior-activities-plan",
+      "name": "Presentation of the 2027 Municipal Senior Activities Plan",
+      "category": "Events",
+      "period": "dated",
+      "date": "2027-01-20T10:00:00",
+      "area": "Terceira Island",
+      "venue": "Centro Interpretativo de Angra do Heroísmo",
+      "description": "Centro Interpretativo de Angra do Heroísmo will host, on Wednesday, January 20, 2027, at 10:00, the presentation of the 2027 Municipal Senior Activities Plan. This initiative introduces the municipal programme of activities planned for 2027, aimed at promoting active ageing, well-being and the adoption of healthy lifestyles among the senior population. Free admission.",
+      "source": "https://eventosterceira.pt/special/",
+      "sourceLabel": "Eventos Terceira",
+      "map": "Centro Interpretativo de Angra do Heroísmo",
       "image": ""
     },
     {
