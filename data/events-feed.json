@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:58:10+00:00",
+  "generatedAt": "2026-12-31T13:16:56+00:00",
   "timezone": "UTC",
   "scope": "Terceira, Azores",
   "sourcesChecked": [
@@ -12,7 +12,7 @@
     {
       "url": "https://eventosterceira.pt/pt/special/",
       "ok": true,
-      "structuredEvents": 98
+      "structuredEvents": 95
     },
     {
       "url": "https://eventosterceira.pt/pt/",
@@ -69,20 +69,6 @@
       "source": "https://eventosterceira.pt/pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Museu de Angra do Heroísmo",
-      "image": ""
-    },
-    {
-      "id": "aventuras-fant-sticas",
-      "name": "Aventuras Fantásticas",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-01-28T15:00:00",
-      "area": "Terceira Island",
-      "venue": "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro",
-      "description": "📅 Date: January 28 to December 30, 2026 (Wednesdays) 🕒 Time: 15:00–17:00 📍 Venue: Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro is running the activity «Aventuras Fantásticas», based on the collection of the same name by British authors Ian Livingstone and Steve Jackson, creators of the famous gamebooks, in which the reader is challenged to overcome successive obstacles, with progressively increasing levels of difficulty. The initiative…",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro",
       "image": ""
     },
     {
@@ -310,34 +296,6 @@
       "image": ""
     },
     {
-      "id": "bibliographic-exhibition-a-ilha-e-a-escrita",
-      "name": "Bibliographic Exhibition – A Ilha e a Escrita",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-11-06",
-      "area": "Terceira Island",
-      "venue": "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro",
-      "description": "📅 Date: November 6 to December 30, 2026 🕒 Time: According to the library’s opening hours 📍 Location: Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro The exhibition «A Ilha e a Escrita» celebrates the rich literary output of writers from archipelagic territories, with special emphasis on the creative worlds of the Açores, Madeira and Cabo Verde. Through a sensitive and multifaceted perspective, the exhibition reveals how island life — marked by isolation…",
-      "source": "https://eventosterceira.pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro",
-      "image": ""
-    },
-    {
-      "id": "mostra-bibliogr-fica-a-ilha-e-a-escrita",
-      "name": "Mostra Bibliográfica – A Ilha e a Escrita",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-11-06",
-      "area": "Terceira Island",
-      "venue": "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro",
-      "description": "📅 Data: 6 de novembro a 30 de dezembro de 2026 🕒 Hora: Conforme o horário de funcionamento da biblioteca 📍 Local: Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro A mostra bibliográfica «A Ilha e a Escrita» celebra a rica produção literária de escritores de territórios arquipelágicos, com especial destaque para os universos criativos dos Açores, da Madeira e de Cabo Verde. Através de um olhar sensível e plural, a mostra revela como a condição insular — marcada pelo isolamento…",
-      "source": "https://eventosterceira.pt/pt/special/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro",
-      "image": ""
-    },
-    {
       "id": "diversas-s-o-as-cores-das-hist-rias",
       "name": "Diversas são as Cores das Histórias",
       "category": "Events",
@@ -492,20 +450,6 @@
       "image": ""
     },
     {
-      "id": "exhibition-anjos-de-natal",
-      "name": "Exhibition: Anjos de Natal",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-11-30",
-      "area": "Ermida de Nossa Senhora da Saúde, Praça Velha, Angra do Heroísmo",
-      "venue": "Ermida de Nossa Senhora da Saúde",
-      "description": "Christmas angels made by members of Angra’s community centres are on display inside the chapel in Praça Velha. Free admission.",
-      "source": "https://www.instagram.com/p/DgOBTjMIdpu/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Ermida de Nossa Senhora da Saúde",
-      "image": ""
-    },
-    {
       "id": "exhibition-half-a-century-on-stage-50-years-of-alpendre-theatre-group",
       "name": "Exhibition: Half a Century on Stage — 50 Years of Alpendre Theatre Group",
       "category": "Events",
@@ -517,20 +461,6 @@
       "source": "https://eventosterceira.pt/special/",
       "sourceLabel": "Eventos Terceira",
       "map": "Biblioteca Pública e Arquivo Regional Luís da Silva Ribeiro",
-      "image": ""
-    },
-    {
-      "id": "exposi-o-anjos-de-natal",
-      "name": "Exposição: Anjos de Natal",
-      "category": "Events",
-      "period": "dated",
-      "date": "2026-11-30",
-      "area": "Ermida de Nossa Senhora da Saúde, Praça Velha, Angra do Heroísmo",
-      "venue": "Ermida de Nossa Senhora da Saúde",
-      "description": "Os centros de convívio do concelho de Angra expõem os seus anjos de Natal na ermida da Praça Velha. Entrada livre.",
-      "source": "https://www.instagram.com/p/DgOBTjMIdpu/",
-      "sourceLabel": "Eventos Terceira",
-      "map": "Ermida de Nossa Senhora da Saúde",
       "image": ""
     },
     {
